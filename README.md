@@ -305,6 +305,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | CSS Formatter | Retire a minificação e formate o código CSS. | [Link](https://www.cleancss.com/css-beautify/) |
 | CSS Minifier | Conversor de código CSS para CSS minificado. | [Link](https://cssminifier.com/) |
 | CSS W3.org | Validar CSS. | [Link](https://jigsaw.w3.org/css-validator/) |
+| DataSimula | Gera dados fictícios relacionados no navegador para testar consultas SQL e interfaces. | [Link](https://datasimula.com/) |
 | DbDiagram | Crie elegantes diagramas de banco de dados e gere script DDL. | [Link](https://dbdiagram.io/home) |
 | Debuggex: Online visual regex tester. JavaScript, Python, and PCRE | Construa e teste expressões regulares. | [Link](https://www.debuggex.com) |
 | DevDocs | DevDocs combina várias documentações de API em uma interface rápida, organizada e pesquisáveis. | [Link](https://devdocs.io/) |
