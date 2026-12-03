@@ -128,6 +128,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 | Nome         | Descrição     | Site |
 |--------------|-----------|------------|
+| Awesome Embodied AI | Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica. | [Link](https://github.com/fendouai/awesome-embodied-ai) |
 | Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
 | ❤️ ChatGPT | O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo. | [Link](https://chat.openai.com/chat) |
 | Copilot | O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples. | [Link](https://copilot.microsoft.com/?wlexpsignin=1) |
