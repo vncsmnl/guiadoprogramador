@@ -132,6 +132,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
 | ❤️ ChatGPT | O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo. | [Link](https://chat.openai.com/chat) |
 | Copilot | O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples. | [Link](https://copilot.microsoft.com/?wlexpsignin=1) |
+| Free LLM API Hub | Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste: limites, se pedem cartão ou telefone e a data em que cada entrada foi verificada. Site e API JSON gratuitos, sem conta. | [Link](https://freellmapihub.com) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
 | Kits AI |  Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
 | Phind | Mecanismo de busca de IA desenvolvido para desenvolvedores. | [Link](https://www.phind.com/search?home=true) |
