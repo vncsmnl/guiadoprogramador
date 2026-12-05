@@ -351,6 +351,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Mussum Ipsum | Gerador de texto fictício. | [Link](https://mussumipsum.com/) |
 | NPM HTTP-Server | Rode um servidor local com um pacote npm. | [Link](https://www.npmjs.com/package/http-server) |
 | Online C Compiler | Ferramenta para compilar C online. | [Link](https://www.onlinegdb.com/online_c_compiler) |
+| OnlineCompiler.io | Compilador online gratuito para 46 linguagens, com uma API que executa código e corrige com casos de teste. | [Link](https://onlinecompiler.io/pt/compilador-online) |
 | Patterns.dev | Design patterns para projetos web modernos. | [Link](https://www.patterns.dev/) |
 | Pythonium | Caixa de ferramentas dedicada ao Python: verificador de código, testador de expressões regulares, API mock, gerador de dados e muito mais. | [Link](https://pythonium.net/) |
 | React Dev Tools | Ferramenta para debug do ReactJS. | [Link](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) |
