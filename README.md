@@ -492,7 +492,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Pure.css | Framework CSS responsivo. | [Link](https://purecss.io/) |
 | Sketch | Desenvolvimento de layouts em alta qualidade. | [Link](https://www.sketch.com/) |
 | Squoosh.app | Compressor de imagens e comparador, via navegador. | [Link](https://squoosh.app/) |
-| ❤️ Stable Diffusion Online | Stable Diffusion é um modelo latente de difusão de texto para imagem capaz de gerar imagens fotorrealistas a partir de qualquer entrada de texto, cultiva liberdade autônoma para produzir imagens incríveis, capacita bilhões de pessoas a criar arte impressionante em segundos. | [Link](https://stablediffusionweb.com/) |
+| ❤️ Yeri AI (antigo Stable Diffusion Online) | Plataforma online multimodelo de geração de imagens e vídeos com IA (antigo StableDiffusionWeb.com), com biblioteca de prompts e ferramentas de edição no navegador. | [Link](https://yeri.ai/) |
 | SweetAlert2 | Biblioteca JavaScript de alertas responsivos e customizáveis. | [Link](https://sweetalert2.github.io/) |
 | Tailwind CSS | Framework de estilo CSS. | [Link](https://tailwindcss.com/) |
 | UI Gradients | UI gradientes para utilizar. | [Link](https://uigradients.com/) |
