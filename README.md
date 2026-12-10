@@ -287,6 +287,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | .NET Fiddle | Codifique e compartilhe projetos C# online. | [Link](https://dotnetfiddle.net/) |
 | 1PageRank | Ranqueie seu site nos mecanismos de buscas e aprenda com a concorrência. | [Link](http://www.1pagerank.com/) |
 | 4Devs | Ferramentas online gratuitas, geradores de cpf, conta bancária, pessoas, CNPJ, CEP, RG, validadores, encoders e muitas outras. | [Link](https://www.4devs.com.br/) |
+| AllRatesToday | API de taxas de câmbio com as taxas de referência do BCE, sem chave e com CORS aberto. | [Link](https://allratestoday.com/open-api/) |
 | ❤️ Any API | Diretório gratuito com APIs públicas. | [Link](https://any-api.com/) |
 | Autoprefixer CSS | Transpile código CSS atual para código CSS com maior cobertura de navegadores antigos. | [Link](http://autoprefixer.github.io/) |
 | BestJSON JSON Diff | Compare estruturas JSON localmente no navegador e veja alterações por caminho, sem cadastro. | [Link](https://bestjson.com/json-diff) |
