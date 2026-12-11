@@ -319,6 +319,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | ❤️ Firebase | Desenvolva aplicativos mobile e web incríveis este serviço da Google. | [Link](https://firebase.google.com/?hl=pt-BR) |
 | Firefox Developer Edition | Navegador web para desenvolvedores web. | [Link](https://www.mozilla.org/pt-BR/firefox/developer/) |
 | Generate Data | Gerador de dados para testes. | [Link](http://www.generatedata.com/) |
+| Geraja | Gerador e validador de CPF e CNPJ (numérico e alfanumérico) para testes. Monta massa de teste de CPF com casos inválidos e de borda e exporta em CSV, JSON, Jest e pytest. | [Link](https://geraja.com/) |
 | Git Command Explorer | Encontre os comandos certos que você precisa sem vasculhar a web. | [Link](https://gitexplorer.com/) |
 | ❤️ GitHub Gist | Faça pequenas anotações e pequenos códigos no GitHub Gist. | [Link](https://gist.github.com/) |
 | Google Transparency Report | Verificar segurança de um site. | [Link](https://transparencyreport.google.com/safe-browsing/search) |
