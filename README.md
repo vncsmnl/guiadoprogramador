@@ -132,6 +132,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
 | ❤️ ChatGPT | O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo. | [Link](https://chat.openai.com/chat) |
 | Copilot | O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples. | [Link](https://copilot.microsoft.com/?wlexpsignin=1) |
+| Health Vietnam | Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021). | [Link](https://github.com/healthvietnam/healthvietnam.com) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
 | Kits AI |  Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
 | Phind | Mecanismo de busca de IA desenvolvido para desenvolvedores. | [Link](https://www.phind.com/search?home=true) |
