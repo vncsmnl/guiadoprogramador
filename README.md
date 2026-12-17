@@ -491,6 +491,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | PSD-To-CSS-Shadow | Gera o script para uma sombra (box-shadow & text-shadow) no CSS baseado nas configurações de sombra no Photoshop. | [Link](http://psd-to-css-shadows.com/) |
 | Pure.css | Framework CSS responsivo. | [Link](https://purecss.io/) |
 | Sketch | Desenvolvimento de layouts em alta qualidade. | [Link](https://www.sketch.com/) |
+| SpokesX Video Tools | Ferramentas gratuitas no navegador (sem cadastro) para validar legendas WebVTT/SRT e zonas seguras 9:16 de vídeos curtos. | [Link](https://www.spokesx.com/tools) |
 | Squoosh.app | Compressor de imagens e comparador, via navegador. | [Link](https://squoosh.app/) |
 | ❤️ Stable Diffusion Online | Stable Diffusion é um modelo latente de difusão de texto para imagem capaz de gerar imagens fotorrealistas a partir de qualquer entrada de texto, cultiva liberdade autônoma para produzir imagens incríveis, capacita bilhões de pessoas a criar arte impressionante em segundos. | [Link](https://stablediffusionweb.com/) |
 | SweetAlert2 | Biblioteca JavaScript de alertas responsivos e customizáveis. | [Link](https://sweetalert2.github.io/) |
