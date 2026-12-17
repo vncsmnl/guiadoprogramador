@@ -97,8 +97,10 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 |--------------|-----------|------------|
 | ❤️ Awesome | Listas incríveis sobre todos os tipos de tópicos interessantes. | [Link](https://github.com/sindresorhus/awesome) |
 | Awesome Cheatsheets | Cheatsheets impressionantes para linguagens de programação, estruturas e ferramentas de desenvolvimento populares. Eles incluem tudo o que você deve saber em um único arquivo. | [Link](https://github.com/LeCoupa/awesome-cheatsheets) |
+| Awesome Dev Tools | Ferramentas de desenvolvimento que funcionam com qualquer linguagem: linha de comando, Git, clientes de API, bancos de dados, contêineres, túneis, linters e depuração. | [Link](https://github.com/open-lists/awesome-dev-tools) |
 | Awesome Indexed | Ótimo para descobrir e encontrar alternativas. | [Link](https://awesome-indexed.mathew-davies.co.uk/) |
 | Awesome Open Source | Encontre código aberto pesquisando, navegando e combinando 168.693 tópicos em 59 categorias e 5.759.467 projetos. | [Link](https://awesomeopensource.com/) |
+| Awesome Open Source Apps | Aplicativos de código aberto para o dia a dia no macOS, Windows, Linux, Android e iOS. | [Link](https://github.com/open-lists/awesome-open-source-apps) |
 | Awesome Piracy | Uma lista com curadoria sobre 🏴‍☠️. | [Link](https://official-awesome-piracy.vercel.app/) |
 | Awesome Viewer | Clique para explorar uma das listas incríveis abaixo. | [Link](https://awesome.digitalbunker.dev/) |
 | ❤️ AwesomeSearch | AwesomeSearch faz com que você encontre o que deseja em listas incríveis mais rapidamente. | [Link](https://awesomelists.top/#/) |
