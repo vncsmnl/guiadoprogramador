@@ -496,6 +496,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | PSD-To-CSS-Shadow | Gera o script para uma sombra (box-shadow & text-shadow) no CSS baseado nas configurações de sombra no Photoshop. | [Link](http://psd-to-css-shadows.com/) |
 | Pure.css | Framework CSS responsivo. | [Link](https://purecss.io/) |
 | Sketch | Desenvolvimento de layouts em alta qualidade. | [Link](https://www.sketch.com/) |
+| SpokesX Video Tools | Ferramentas gratuitas no navegador (sem cadastro) para validar legendas WebVTT/SRT e zonas seguras 9:16 de vídeos curtos. | [Link](https://www.spokesx.com/tools) |
 | Squoosh.app | Compressor de imagens e comparador, via navegador. | [Link](https://squoosh.app/) |
 | ❤️ Yeri AI (antigo Stable Diffusion Online) | Plataforma online multimodelo de geração de imagens e vídeos com IA (antigo StableDiffusionWeb.com), com biblioteca de prompts e ferramentas de edição no navegador. | [Link](https://yeri.ai/) |
 | SweetAlert2 | Biblioteca JavaScript de alertas responsivos e customizáveis. | [Link](https://sweetalert2.github.io/) |
