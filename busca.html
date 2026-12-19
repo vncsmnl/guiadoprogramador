@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Encontre ferramentas, cursos e outros recursos do Guia do Programador.">
+  <title>Buscar recursos | Guia do Programador</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/busca.css">
+  <script src="assets/busca.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav aria-label="Guia">
+      <a href="./">Guia do Programador</a>
+      <a href="TRILHAS.html">Trilhas de estudo</a>
+    </nav>
+    <h1>Buscar recursos</h1>
+    <form id="filtros" role="search">
+      <label class="consulta">Nome, descrição ou categoria
+        <input id="consulta" type="search" placeholder="Ex.: Python, CSS, código aberto">
+      </label>
+      <div class="opcoes">
+        <label>Categoria <select id="categoria"><option value="">Todas</option></select></label>
+        <label>Idioma <select id="idioma"><option value="">Todos</option></select></label>
+        <label>Nível
+          <select id="nivel">
+            <option value="">Todos</option>
+            <option value="iniciante">Iniciante</option>
+            <option value="intermediário">Intermediário</option>
+            <option value="avançado">Avançado</option>
+          </select>
+        </label>
+        <label>Acesso <select id="acesso"><option value="">Todos</option></select></label>
+      </div>
+      <button type="reset">Limpar filtros</button>
+    </form>
+    <p id="status" role="status">Carregando catálogo…</p>
+    <ul id="resultados" aria-label="Recursos encontrados"></ul>
+    <button id="mais" type="button" hidden>Mostrar mais</button>
+    <noscript>
+      <style>#filtros, #status { display: none; }</style>
+      <p>Ative o JavaScript para usar a busca ou consulte o <a href="./">guia</a> e a <a href="CURSOS.html">lista de cursos</a>.</p>
+    </noscript>
+  </main>
+</body>
+</html>

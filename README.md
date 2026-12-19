@@ -36,6 +36,8 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 ## 📢 Para quem está começando agora.
 
+[busque no catálogo online](https://vncsmnl.github.io/guiadoprogramador/busca.html).
+
 > **Não se deixe intimidar pela quantidade de informações desta compilação. Acredito que quem está começando pode usá-lo como suporte para seus estudos, ao invés de estabelecer uma meta para si.** À medida que você adquire mais conhecimento, este conteúdo se tornará mais fácil de entender e aplicar. Sempre que você tiver alguma dúvida ou quiser saber mais sobre um estudo, por favor avise.
 
 ## 🦾 Seja um colaborador:
@@ -128,8 +130,10 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 ## 🤖 Inteligência Artificial.
 
-| Nome         | Descrição     | Site |
-|--------------|-----------|------------|
+<!-- catalogo:ia:inicio -->
+
+| Nome | Descrição | Site |
+| --- | --- | --- |
 | AITrustList | Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro. | [Link](https://aitrustlist.com/) |
 | Awesome Embodied AI | Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica. | [Link](https://github.com/fendouai/awesome-embodied-ai) |
 | Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
@@ -138,10 +142,12 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Free LLM API Hub | Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste: limites, se pedem cartão ou telefone e a data em que cada entrada foi verificada. Site e API JSON gratuitos, sem conta. | [Link](https://freellmapihub.com) |
 | Health Vietnam | Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021). | [Link](https://github.com/healthvietnam/healthvietnam.com) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
-| Kits AI |  Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
+| Kits AI | Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
 | Phind | Mecanismo de busca de IA desenvolvido para desenvolvedores. | [Link](https://www.phind.com/search?home=true) |
 | ❤️ Theres an ai for that | Encontre e compare os melhores aplicativos e serviços de IA para diversos fins, como compras, escrita, jogos, marketing e muito mais. | [Link](https://theresanaiforthat.com/) |
 | ZeroGPT | Ferramenta que detecta e destaca conteúdo gerado por IA como Chat GPT, GPT 4 e Bard em seu texto. | [Link](https://www.zerogpt.com/) |
+
+<!-- catalogo:ia:fim -->
 
 ## 🖥️ Sites para estudar programação.
 
