@@ -43,7 +43,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 ## 🦾 Seja um colaborador:
 
 1. Deixe uma ⭐ no projeto!
-2. Abra [*Pull Requests*](https://github.com/vncsmnl/GuiaDoProgramador/pulls) com atualizações que você gostaria de ver.
+2. Abra [*Pull Requests*](https://github.com/vncsmnl/GuiaDoProgramador/pulls) com atualizações que você gostaria de ver. Consulte o [guia de contribuição](CONTRIBUTING.md).
 3. Discuta ideias através de [*issues*](https://github.com/vncsmnl/GuiaDoProgramador/issues) ou na nossa [comunidade](https://github.com/vncsmnl/GuiaDoProgramador/discussions).
 4. Compartilhe o repositório com outros **devs**
 
