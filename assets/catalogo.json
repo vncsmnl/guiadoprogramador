@@ -547,6 +547,125 @@
     "origem": "README.md"
   },
   {
+    "nome": "Aider",
+    "descricao": "Agente de terminal para editar código com diferentes modelos e acompanhar as mudanças no Git.",
+    "url": "https://aider.chat/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Amp",
+    "descricao": "Agente de programação para terminal e editores, com suporte a fluxos de trabalho em repositórios.",
+    "url": "https://ampcode.com/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Augment Code",
+    "descricao": "Ferramentas de programação com IA que usam o contexto do repositório no editor e em tarefas delegadas.",
+    "url": "https://www.augmentcode.com/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Claude Code",
+    "descricao": "Agente da Anthropic para navegar no código, editar arquivos e executar comandos e testes.",
+    "url": "https://claude.com/product/claude-code",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Cline",
+    "descricao": "Agente de código aberto disponível como extensão de IDE, ferramenta de terminal e SDK.",
+    "url": "https://github.com/cline/cline",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Codex",
+    "descricao": "Agente da OpenAI para trabalhar em repositórios pelo terminal, editor, aplicativo ou ambiente na nuvem.",
+    "url": "https://openai.com/codex/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Cursor",
+    "descricao": "Editor com agentes de programação, sugestões de código e edição de múltiplos arquivos.",
+    "url": "https://cursor.com/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Devin Desktop (Windsurf)",
+    "descricao": "Editor com agente integrado para entender o repositório e executar mudanças em vários arquivos.",
+    "url": "https://devin.ai/desktop",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Gemini CLI",
+    "descricao": "Agente de terminal do Google Gemini para explorar projetos, editar código e usar ferramentas.",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "GitHub Copilot",
+    "descricao": "Assistente de programação integrado a editores e ao GitHub, com chat, sugestões e agentes de código.",
+    "url": "https://github.com/features/copilot",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "JetBrains Junie",
+    "descricao": "Agente de programação da JetBrains para planejar mudanças, editar arquivos e executar verificações.",
+    "url": "https://junie.jetbrains.com/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Kilo Code",
+    "descricao": "Agente de código aberto disponível em IDE, terminal e nuvem, com suporte a vários provedores de modelos.",
+    "url": "https://kilo.ai/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Kiro",
+    "descricao": "Ambiente de desenvolvimento com agentes e fluxos orientados por especificações de requisitos, design e tarefas.",
+    "url": "https://kiro.dev/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "OpenCode",
+    "descricao": "Agente de programação de código aberto para terminal, editor e desktop, com suporte a vários provedores.",
+    "url": "https://opencode.ai/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "OpenHands",
+    "descricao": "Agente de desenvolvimento de código aberto com interface web, CLI e componentes para executar tarefas em ambientes isolados.",
+    "url": "https://github.com/OpenHands/OpenHands",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Pi",
+    "descricao": "Harness extensível de terminal para agentes de programação, com controle de provedores, ferramentas e sessões.",
+    "url": "https://pi.dev/",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Replit Agent",
+    "descricao": "Agente em ambiente de desenvolvimento no navegador para criar, testar e publicar aplicações.",
+    "url": "https://replit.com/products/agent",
+    "categoria": "Agentes de programação e harnesses de IA",
+    "origem": "README.md"
+  },
+  {
     "nome": "4noobs",
     "descricao": "Repositório desenvolvido para mostrar os conhecimentos básicos em diversas linguagens e ferramentas para desenvolvedores iniciantes.",
     "url": "https://github.com/he4rt/4noobs",

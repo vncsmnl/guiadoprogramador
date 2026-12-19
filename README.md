@@ -53,6 +53,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 - [😎 Awesome Lists](#-awesome-lists)
 - [🗺️ Roadmaps](#-roadmaps)
 - [🤖 Inteligência Artificial](#-inteligência-artificial)
+- [Agentes de programação e harnesses de IA](#agentes-de-programação-e-harnesses-de-ia)
 - [🖥️ Sites para estudar programação](#-sites-para-estudar-programação)
 - [🎨 Sites para desenvolvedor front-end](#-sites-para-desenvolvedor-front-end)
 - [🎮 Sites para aprender a programar jogando](#-sites-para-aprender-a-programar-jogando)
@@ -187,6 +188,30 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | ZeroGPT | Ferramenta que detecta e destaca conteúdo gerado por IA como Chat GPT, GPT 4 e Bard em seu texto. | [Link](https://www.zerogpt.com/) |
 
 <!-- catalogo:ia:fim -->
+
+## Agentes de programação e harnesses de IA
+
+Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um harness organiza o contexto, a sessão e as ferramentas que o agente pode usar.
+
+| Nome | Descrição | Site |
+| --- | --- | --- |
+| Aider | Agente de terminal para editar código com diferentes modelos e acompanhar as mudanças no Git. | [Link](https://aider.chat/) |
+| Amp | Agente de programação para terminal e editores, com suporte a fluxos de trabalho em repositórios. | [Link](https://ampcode.com/) |
+| Augment Code | Ferramentas de programação com IA que usam o contexto do repositório no editor e em tarefas delegadas. | [Link](https://www.augmentcode.com/) |
+| Claude Code | Agente da Anthropic para navegar no código, editar arquivos e executar comandos e testes. | [Link](https://claude.com/product/claude-code) |
+| Cline | Agente de código aberto disponível como extensão de IDE, ferramenta de terminal e SDK. | [Link](https://github.com/cline/cline) |
+| Codex | Agente da OpenAI para trabalhar em repositórios pelo terminal, editor, aplicativo ou ambiente na nuvem. | [Link](https://openai.com/codex/) |
+| Cursor | Editor com agentes de programação, sugestões de código e edição de múltiplos arquivos. | [Link](https://cursor.com/) |
+| Devin Desktop (Windsurf) | Editor com agente integrado para entender o repositório e executar mudanças em vários arquivos. | [Link](https://devin.ai/desktop) |
+| Gemini CLI | Agente de terminal do Google Gemini para explorar projetos, editar código e usar ferramentas. | [Link](https://github.com/google-gemini/gemini-cli) |
+| GitHub Copilot | Assistente de programação integrado a editores e ao GitHub, com chat, sugestões e agentes de código. | [Link](https://github.com/features/copilot) |
+| JetBrains Junie | Agente de programação da JetBrains para planejar mudanças, editar arquivos e executar verificações. | [Link](https://junie.jetbrains.com/) |
+| Kilo Code | Agente de código aberto disponível em IDE, terminal e nuvem, com suporte a vários provedores de modelos. | [Link](https://kilo.ai/) |
+| Kiro | Ambiente de desenvolvimento com agentes e fluxos orientados por especificações de requisitos, design e tarefas. | [Link](https://kiro.dev/) |
+| OpenCode | Agente de programação de código aberto para terminal, editor e desktop, com suporte a vários provedores. | [Link](https://opencode.ai/) |
+| OpenHands | Agente de desenvolvimento de código aberto com interface web, CLI e componentes para executar tarefas em ambientes isolados. | [Link](https://github.com/OpenHands/OpenHands) |
+| Pi | Harness extensível de terminal para agentes de programação, com controle de provedores, ferramentas e sessões. | [Link](https://pi.dev/) |
+| Replit Agent | Agente em ambiente de desenvolvimento no navegador para criar, testar e publicar aplicações. | [Link](https://replit.com/products/agent) |
 
 ## 🖥️ Sites para estudar programação.
 
