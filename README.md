@@ -97,8 +97,10 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 |--------------|-----------|------------|
 | ❤️ Awesome | Listas incríveis sobre todos os tipos de tópicos interessantes. | [Link](https://github.com/sindresorhus/awesome) |
 | Awesome Cheatsheets | Cheatsheets impressionantes para linguagens de programação, estruturas e ferramentas de desenvolvimento populares. Eles incluem tudo o que você deve saber em um único arquivo. | [Link](https://github.com/LeCoupa/awesome-cheatsheets) |
+| Awesome Dev Tools | Ferramentas de desenvolvimento que funcionam com qualquer linguagem: linha de comando, Git, clientes de API, bancos de dados, contêineres, túneis, linters e depuração. | [Link](https://github.com/open-lists/awesome-dev-tools) |
 | Awesome Indexed | Ótimo para descobrir e encontrar alternativas. | [Link](https://awesome-indexed.mathew-davies.co.uk/) |
 | Awesome Open Source | Encontre código aberto pesquisando, navegando e combinando 168.693 tópicos em 59 categorias e 5.759.467 projetos. | [Link](https://awesomeopensource.com/) |
+| Awesome Open Source Apps | Aplicativos de código aberto para o dia a dia no macOS, Windows, Linux, Android e iOS. | [Link](https://github.com/open-lists/awesome-open-source-apps) |
 | Awesome Piracy | Uma lista com curadoria sobre 🏴‍☠️. | [Link](https://official-awesome-piracy.vercel.app/) |
 | Awesome Viewer | Clique para explorar uma das listas incríveis abaixo. | [Link](https://awesome.digitalbunker.dev/) |
 | ❤️ AwesomeSearch | AwesomeSearch faz com que você encontre o que deseja em listas incríveis mais rapidamente. | [Link](https://awesomelists.top/#/) |
@@ -128,10 +130,12 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 | Nome         | Descrição     | Site |
 |--------------|-----------|------------|
+| AITrustList | Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro. | [Link](https://aitrustlist.com/) |
 | Awesome Embodied AI | Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica. | [Link](https://github.com/fendouai/awesome-embodied-ai) |
 | Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
 | ❤️ ChatGPT | O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo. | [Link](https://chat.openai.com/chat) |
 | Copilot | O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples. | [Link](https://copilot.microsoft.com/?wlexpsignin=1) |
+| Free LLM API Hub | Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste: limites, se pedem cartão ou telefone e a data em que cada entrada foi verificada. Site e API JSON gratuitos, sem conta. | [Link](https://freellmapihub.com) |
 | Health Vietnam | Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021). | [Link](https://github.com/healthvietnam/healthvietnam.com) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
 | Kits AI |  Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
@@ -288,6 +292,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | .NET Fiddle | Codifique e compartilhe projetos C# online. | [Link](https://dotnetfiddle.net/) |
 | 1PageRank | Ranqueie seu site nos mecanismos de buscas e aprenda com a concorrência. | [Link](http://www.1pagerank.com/) |
 | 4Devs | Ferramentas online gratuitas, geradores de cpf, conta bancária, pessoas, CNPJ, CEP, RG, validadores, encoders e muitas outras. | [Link](https://www.4devs.com.br/) |
+| AllRatesToday | API de taxas de câmbio com as taxas de referência do BCE, sem chave e com CORS aberto. | [Link](https://allratestoday.com/open-api/) |
 | ❤️ Any API | Diretório gratuito com APIs públicas. | [Link](https://any-api.com/) |
 | Autoprefixer CSS | Transpile código CSS atual para código CSS com maior cobertura de navegadores antigos. | [Link](http://autoprefixer.github.io/) |
 | BestJSON JSON Diff | Compare estruturas JSON localmente no navegador e veja alterações por caminho, sem cadastro. | [Link](https://bestjson.com/json-diff) |
@@ -320,6 +325,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | ❤️ Firebase | Desenvolva aplicativos mobile e web incríveis este serviço da Google. | [Link](https://firebase.google.com/?hl=pt-BR) |
 | Firefox Developer Edition | Navegador web para desenvolvedores web. | [Link](https://www.mozilla.org/pt-BR/firefox/developer/) |
 | Generate Data | Gerador de dados para testes. | [Link](http://www.generatedata.com/) |
+| Geraja | Gerador e validador de CPF e CNPJ (numérico e alfanumérico) para testes. Monta massa de teste de CPF com casos inválidos e de borda e exporta em CSV, JSON, Jest e pytest. | [Link](https://geraja.com/) |
 | Git Command Explorer | Encontre os comandos certos que você precisa sem vasculhar a web. | [Link](https://gitexplorer.com/) |
 | ❤️ GitHub Gist | Faça pequenas anotações e pequenos códigos no GitHub Gist. | [Link](https://gist.github.com/) |
 | Google Transparency Report | Verificar segurança de um site. | [Link](https://transparencyreport.google.com/safe-browsing/search) |
@@ -352,6 +358,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Mussum Ipsum | Gerador de texto fictício. | [Link](https://mussumipsum.com/) |
 | NPM HTTP-Server | Rode um servidor local com um pacote npm. | [Link](https://www.npmjs.com/package/http-server) |
 | Online C Compiler | Ferramenta para compilar C online. | [Link](https://www.onlinegdb.com/online_c_compiler) |
+| OnlineCompiler.io | Compilador online gratuito para 46 linguagens, com uma API que executa código e corrige com casos de teste. | [Link](https://onlinecompiler.io/pt/compilador-online) |
 | Patterns.dev | Design patterns para projetos web modernos. | [Link](https://www.patterns.dev/) |
 | Pythonium | Caixa de ferramentas dedicada ao Python: verificador de código, testador de expressões regulares, API mock, gerador de dados e muito mais. | [Link](https://pythonium.net/) |
 | React Dev Tools | Ferramenta para debug do ReactJS. | [Link](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) |
@@ -492,8 +499,9 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | PSD-To-CSS-Shadow | Gera o script para uma sombra (box-shadow & text-shadow) no CSS baseado nas configurações de sombra no Photoshop. | [Link](http://psd-to-css-shadows.com/) |
 | Pure.css | Framework CSS responsivo. | [Link](https://purecss.io/) |
 | Sketch | Desenvolvimento de layouts em alta qualidade. | [Link](https://www.sketch.com/) |
+| SpokesX Video Tools | Ferramentas gratuitas no navegador (sem cadastro) para validar legendas WebVTT/SRT e zonas seguras 9:16 de vídeos curtos. | [Link](https://www.spokesx.com/tools) |
 | Squoosh.app | Compressor de imagens e comparador, via navegador. | [Link](https://squoosh.app/) |
-| ❤️ Stable Diffusion Online | Stable Diffusion é um modelo latente de difusão de texto para imagem capaz de gerar imagens fotorrealistas a partir de qualquer entrada de texto, cultiva liberdade autônoma para produzir imagens incríveis, capacita bilhões de pessoas a criar arte impressionante em segundos. | [Link](https://stablediffusionweb.com/) |
+| ❤️ Yeri AI (antigo Stable Diffusion Online) | Plataforma online multimodelo de geração de imagens e vídeos com IA (antigo StableDiffusionWeb.com), com biblioteca de prompts e ferramentas de edição no navegador. | [Link](https://yeri.ai/) |
 | SweetAlert2 | Biblioteca JavaScript de alertas responsivos e customizáveis. | [Link](https://sweetalert2.github.io/) |
 | Tailwind CSS | Framework de estilo CSS. | [Link](https://tailwindcss.com/) |
 | UI Gradients | UI gradientes para utilizar. | [Link](https://uigradients.com/) |
