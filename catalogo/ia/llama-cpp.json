@@ -1,0 +1,5 @@
+{
+  "nome": "llama.cpp",
+  "descricao": "Executa modelos de linguagem localmente e oferece ferramentas de linha de comando e um servidor de inferência.",
+  "url": "https://github.com/ggml-org/llama.cpp"
+}

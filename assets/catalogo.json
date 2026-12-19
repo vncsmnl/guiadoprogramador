@@ -245,6 +245,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Arena AI",
+    "descricao": "Compara respostas de modelos em duelos e publica classificações por tipo de tarefa.",
+    "url": "https://arena.ai/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "Awesome Embodied AI",
     "descricao": "Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica.",
     "url": "https://github.com/fendouai/awesome-embodied-ai",
@@ -256,16 +263,30 @@
     ]
   },
   {
-    "nome": "Bard",
-    "descricao": "Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias.",
-    "url": "https://bard.google.com/chat",
+    "nome": "Black Forest Labs — FLUX",
+    "descricao": "Família de modelos para gerar e editar imagens a partir de texto e imagens de referência.",
+    "url": "https://bfl.ai/",
     "categoria": "Inteligência Artificial",
     "origem": "README.md"
   },
   {
     "nome": "❤️ ChatGPT",
-    "descricao": "O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo.",
-    "url": "https://chat.openai.com/chat",
+    "descricao": "Assistente da OpenAI para conversar, pesquisar, analisar arquivos e trabalhar com texto, imagens e código.",
+    "url": "https://chatgpt.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Claude",
+    "descricao": "Assistente da Anthropic para escrever, analisar documentos e trabalhar com código.",
+    "url": "https://claude.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Claude — modelos",
+    "descricao": "Catálogo oficial das famílias Opus, Sonnet e Haiku, com capacidades e limites por modelo.",
+    "url": "https://platform.claude.com/docs/en/models/overview",
     "categoria": "Inteligência Artificial",
     "origem": "README.md"
   },
@@ -273,6 +294,13 @@
     "nome": "Copilot",
     "descricao": "O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples.",
     "url": "https://copilot.microsoft.com/?wlexpsignin=1",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "DeepSeek",
+    "descricao": "Chat e catálogo de modelos DeepSeek para tarefas gerais, programação e raciocínio.",
+    "url": "https://www.deepseek.com/",
     "categoria": "Inteligência Artificial",
     "origem": "README.md"
   },
@@ -297,6 +325,38 @@
     "acesso": "gratuito"
   },
   {
+    "nome": "Gemini",
+    "descricao": "Assistente do Google para conversar, analisar arquivos e trabalhar com texto, imagens e código.",
+    "url": "https://gemini.google.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "pt",
+      "multilíngue"
+    ]
+  },
+  {
+    "nome": "Gemini — modelos",
+    "descricao": "Catálogo de modelos multimodais do Google com variantes para raciocínio, baixa latência e tarefas especializadas.",
+    "url": "https://aistudio.google.com/docs/models",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Gemma",
+    "descricao": "Família do Google com pesos disponíveis para download e execução local, conforme a variante.",
+    "url": "https://deepmind.google/models/gemma/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Grok",
+    "descricao": "Assistente e família de modelos da xAI, com chat, pesquisa e geração de imagens.",
+    "url": "https://grok.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "Health Vietnam",
     "descricao": "Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021).",
     "url": "https://github.com/healthvietnam/healthvietnam.com",
@@ -308,12 +368,26 @@
     ]
   },
   {
+    "nome": "Hugging Face Models",
+    "descricao": "Catálogo de modelos com cartões, arquivos para download e filtros por tarefa, formato e licença.",
+    "url": "https://huggingface.co/models",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "HumanPen",
     "descricao": "Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar.",
     "url": "https://humanpen.net/",
     "categoria": "Inteligência Artificial",
     "origem": "README.md",
     "acesso": "pago"
+  },
+  {
+    "nome": "Kimi",
+    "descricao": "Modelos da Moonshot AI, com variantes voltadas a raciocínio, código e tarefas multimodais.",
+    "url": "https://huggingface.co/moonshotai",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
   },
   {
     "nome": "Kits AI",
@@ -333,6 +407,55 @@
     ],
     "nivel": "intermediário",
     "acesso": "freemium"
+  },
+  {
+    "nome": "Llama",
+    "descricao": "Família de modelos da Meta com pesos disponíveis sob os termos de licença de cada versão.",
+    "url": "https://huggingface.co/meta-llama",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "llama.cpp",
+    "descricao": "Executa modelos de linguagem localmente e oferece ferramentas de linha de comando e um servidor de inferência.",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "LM Studio",
+    "descricao": "Aplicativo para descobrir, baixar e executar modelos locais por uma interface gráfica ou servidor local.",
+    "url": "https://lmstudio.ai/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Midjourney",
+    "descricao": "Serviço de geração e edição de imagens a partir de prompts e referências visuais.",
+    "url": "https://www.midjourney.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "MiniMax",
+    "descricao": "Catálogo oficial da MiniMax no Hugging Face, com modelos de linguagem e recursos multimodais.",
+    "url": "https://huggingface.co/MiniMaxAI",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Mistral AI",
+    "descricao": "Famílias de modelos para texto, código e tarefas multimodais, com opções de API e pesos disponíveis em alguns modelos.",
+    "url": "https://mistral.ai/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "NotebookLM",
+    "descricao": "Organiza fontes de pesquisa e gera respostas, resumos e materiais de estudo a partir dos documentos fornecidos.",
+    "url": "https://notebook.google/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
   },
   {
     "nome": "Ollama",
@@ -356,6 +479,27 @@
     ]
   },
   {
+    "nome": "OpenAI — modelos GPT",
+    "descricao": "Catálogo oficial de modelos para texto, raciocínio, visão, áudio e outras tarefas na API da OpenAI.",
+    "url": "https://developers.openai.com/api/docs/models",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "OpenRouter",
+    "descricao": "Reúne modelos de diferentes provedores em uma API e permite comparar preços e capacidades.",
+    "url": "https://openrouter.ai/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Perplexity",
+    "descricao": "Mecanismo de busca com IA que responde a perguntas e apresenta links para as fontes consultadas.",
+    "url": "https://www.perplexity.ai/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "Phind",
     "descricao": "Mecanismo de busca de IA desenvolvido para desenvolvedores.",
     "url": "https://www.phind.com/search?home=true",
@@ -375,9 +519,23 @@
     "acesso": "freemium"
   },
   {
+    "nome": "Qwen",
+    "descricao": "Família da Alibaba com modelos para texto, código, visão e outras modalidades.",
+    "url": "https://qwen.ai/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "❤️ Theres an ai for that",
     "descricao": "Encontre e compare os melhores aplicativos e serviços de IA para diversos fins, como compras, escrita, jogos, marketing e muito mais.",
     "url": "https://theresanaiforthat.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Z.ai — GLM",
+    "descricao": "Família de modelos GLM com variantes para texto, geração de código e visão.",
+    "url": "https://huggingface.co/zai-org",
     "categoria": "Inteligência Artificial",
     "origem": "README.md"
   },

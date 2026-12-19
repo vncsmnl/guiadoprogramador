@@ -147,21 +147,43 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Nome | Descrição | Site |
 | --- | --- | --- |
 | AITrustList | Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro. | [Link](https://aitrustlist.com/) |
+| Arena AI | Compara respostas de modelos em duelos e publica classificações por tipo de tarefa. | [Link](https://arena.ai/) |
 | Awesome Embodied AI | Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica. | [Link](https://github.com/fendouai/awesome-embodied-ai) |
-| Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
-| ❤️ ChatGPT | O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo. | [Link](https://chat.openai.com/chat) |
+| Black Forest Labs — FLUX | Família de modelos para gerar e editar imagens a partir de texto e imagens de referência. | [Link](https://bfl.ai/) |
+| ❤️ ChatGPT | Assistente da OpenAI para conversar, pesquisar, analisar arquivos e trabalhar com texto, imagens e código. | [Link](https://chatgpt.com/) |
+| Claude | Assistente da Anthropic para escrever, analisar documentos e trabalhar com código. | [Link](https://claude.com/) |
+| Claude — modelos | Catálogo oficial das famílias Opus, Sonnet e Haiku, com capacidades e limites por modelo. | [Link](https://platform.claude.com/docs/en/models/overview) |
 | Copilot | O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples. | [Link](https://copilot.microsoft.com/?wlexpsignin=1) |
+| DeepSeek | Chat e catálogo de modelos DeepSeek para tarefas gerais, programação e raciocínio. | [Link](https://www.deepseek.com/) |
 | DuckDB VSS | Extensão experimental do DuckDB que cria índices vetoriais HNSW para consultas por similaridade. | [Link](https://duckdb.org/docs/stable/core_extensions/vss) |
 | Free LLM API Hub | Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste: limites, se pedem cartão ou telefone e a data em que cada entrada foi verificada. Site e API JSON gratuitos, sem conta. | [Link](https://freellmapihub.com) |
+| Gemini | Assistente do Google para conversar, analisar arquivos e trabalhar com texto, imagens e código. | [Link](https://gemini.google.com/) |
+| Gemini — modelos | Catálogo de modelos multimodais do Google com variantes para raciocínio, baixa latência e tarefas especializadas. | [Link](https://aistudio.google.com/docs/models) |
+| Gemma | Família do Google com pesos disponíveis para download e execução local, conforme a variante. | [Link](https://deepmind.google/models/gemma/) |
+| Grok | Assistente e família de modelos da xAI, com chat, pesquisa e geração de imagens. | [Link](https://grok.com/) |
 | Health Vietnam | Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021). | [Link](https://github.com/healthvietnam/healthvietnam.com) |
+| Hugging Face Models | Catálogo de modelos com cartões, arquivos para download e filtros por tarefa, formato e licença. | [Link](https://huggingface.co/models) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
+| Kimi | Modelos da Moonshot AI, com variantes voltadas a raciocínio, código e tarefas multimodais. | [Link](https://huggingface.co/moonshotai) |
 | Kits AI | Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
 | Langfuse | Observabilidade e avaliação de aplicações de IA, com rastreamento de chamadas, métricas e gestão de prompts. | [Link](https://github.com/langfuse/langfuse) |
+| Llama | Família de modelos da Meta com pesos disponíveis sob os termos de licença de cada versão. | [Link](https://huggingface.co/meta-llama) |
+| llama.cpp | Executa modelos de linguagem localmente e oferece ferramentas de linha de comando e um servidor de inferência. | [Link](https://github.com/ggml-org/llama.cpp) |
+| LM Studio | Aplicativo para descobrir, baixar e executar modelos locais por uma interface gráfica ou servidor local. | [Link](https://lmstudio.ai/) |
+| Midjourney | Serviço de geração e edição de imagens a partir de prompts e referências visuais. | [Link](https://www.midjourney.com/) |
+| MiniMax | Catálogo oficial da MiniMax no Hugging Face, com modelos de linguagem e recursos multimodais. | [Link](https://huggingface.co/MiniMaxAI) |
+| Mistral AI | Famílias de modelos para texto, código e tarefas multimodais, com opções de API e pesos disponíveis em alguns modelos. | [Link](https://mistral.ai/) |
+| NotebookLM | Organiza fontes de pesquisa e gera respostas, resumos e materiais de estudo a partir dos documentos fornecidos. | [Link](https://notebook.google/) |
 | Ollama | Executa e serve modelos de linguagem localmente para uso pelo terminal e por aplicações. | [Link](https://github.com/ollama/ollama) |
 | Open WebUI | Interface web auto-hospedável para conversar com modelos locais ou provedores compatíveis e consultar documentos. | [Link](https://github.com/open-webui/open-webui) |
+| OpenAI — modelos GPT | Catálogo oficial de modelos para texto, raciocínio, visão, áudio e outras tarefas na API da OpenAI. | [Link](https://developers.openai.com/api/docs/models) |
+| OpenRouter | Reúne modelos de diferentes provedores em uma API e permite comparar preços e capacidades. | [Link](https://openrouter.ai/) |
+| Perplexity | Mecanismo de busca com IA que responde a perguntas e apresenta links para as fontes consultadas. | [Link](https://www.perplexity.ai/) |
 | Phind | Mecanismo de busca de IA desenvolvido para desenvolvedores. | [Link](https://www.phind.com/search?home=true) |
 | Qdrant | Banco de dados vetorial com filtros por metadados, útil para busca semântica e recuperação de documentos em aplicações RAG. | [Link](https://github.com/qdrant/qdrant) |
+| Qwen | Família da Alibaba com modelos para texto, código, visão e outras modalidades. | [Link](https://qwen.ai/) |
 | ❤️ Theres an ai for that | Encontre e compare os melhores aplicativos e serviços de IA para diversos fins, como compras, escrita, jogos, marketing e muito mais. | [Link](https://theresanaiforthat.com/) |
+| Z.ai — GLM | Família de modelos GLM com variantes para texto, geração de código e visão. | [Link](https://huggingface.co/zai-org) |
 | ZeroGPT | Ferramenta que detecta e destaca conteúdo gerado por IA como Chat GPT, GPT 4 e Bard em seu texto. | [Link](https://www.zerogpt.com/) |
 
 <!-- catalogo:ia:fim -->

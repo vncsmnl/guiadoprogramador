@@ -1,0 +1,5 @@
+{
+  "nome": "Llama",
+  "descricao": "Família de modelos da Meta com pesos disponíveis sob os termos de licença de cada versão.",
+  "url": "https://huggingface.co/meta-llama"
+}
