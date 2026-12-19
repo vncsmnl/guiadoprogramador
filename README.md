@@ -61,6 +61,9 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 - [🪡 Geradores de CSS](#-geradores-de-css)
 - [🔎 Sites para buscar vagas remotas](#-sites-para-buscar-vagas-remotas)
 - [🔧 Ferramentas de desenvolvimento](#-ferramentas-de-desenvolvimento)
+- [Self-hosting e contêineres](#self-hosting-e-contêineres)
+- [Arquitetura e entrevistas técnicas](#arquitetura-e-entrevistas-técnicas)
+- [Privacidade e segurança defensiva](#privacidade-e-segurança-defensiva)
 - [📇 Cheat Sheets](#-cheat-sheets)
 - [🗂 Gerenciamento de projetos](#-gerenciamento-de-projetos)
 - [📝 IDEs e editores de código](#-ides-e-editores-de-código)
@@ -100,10 +103,19 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | ❤️ Awesome | Listas incríveis sobre todos os tipos de tópicos interessantes. | [Link](https://github.com/sindresorhus/awesome) |
 | Awesome Cheatsheets | Cheatsheets impressionantes para linguagens de programação, estruturas e ferramentas de desenvolvimento populares. Eles incluem tudo o que você deve saber em um único arquivo. | [Link](https://github.com/LeCoupa/awesome-cheatsheets) |
 | Awesome Dev Tools | Ferramentas de desenvolvimento que funcionam com qualquer linguagem: linha de comando, Git, clientes de API, bancos de dados, contêineres, túneis, linters e depuração. | [Link](https://github.com/open-lists/awesome-dev-tools) |
+| Awesome Docker | Curadoria de ferramentas, guias e projetos para trabalhar com Docker e contêineres. | [Link](https://github.com/veggiemonk/awesome-docker) |
 | Awesome Indexed | Ótimo para descobrir e encontrar alternativas. | [Link](https://awesome-indexed.mathew-davies.co.uk/) |
+| Awesome Interview Questions | Coleção de perguntas de entrevistas técnicas por linguagem, framework e assunto. | [Link](https://github.com/DopplerHQ/awesome-interview-questions) |
+| Awesome LLM Apps | Exemplos de aplicações de IA generativa, com agentes, busca em documentos e execução local. | [Link](https://github.com/Shubhamsaboo/awesome-llm-apps) |
+| Awesome Mac | Catálogo de aplicativos para macOS organizado por finalidade, com ferramentas para desenvolvimento e produtividade. | [Link](https://github.com/jaywcjlove/awesome-mac) |
 | Awesome Open Source | Encontre código aberto pesquisando, navegando e combinando 168.693 tópicos em 59 categorias e 5.759.467 projetos. | [Link](https://awesomeopensource.com/) |
 | Awesome Open Source Apps | Aplicativos de código aberto para o dia a dia no macOS, Windows, Linux, Android e iOS. | [Link](https://github.com/open-lists/awesome-open-source-apps) |
 | Awesome Piracy | Uma lista com curadoria sobre 🏴‍☠️. | [Link](https://official-awesome-piracy.vercel.app/) |
+| Awesome Privacy | Diretório de ferramentas e alternativas voltadas à privacidade, organizado por tipo de serviço. | [Link](https://github.com/pluja/awesome-privacy) |
+| Awesome Rust | Coleção de bibliotecas, ferramentas e materiais de estudo do ecossistema Rust. | [Link](https://github.com/rust-unofficial/awesome-rust) |
+| Awesome Scalability | Artigos e estudos de caso sobre arquitetura, desempenho e confiabilidade de sistemas em larga escala. | [Link](https://github.com/binhnguyennus/awesome-scalability) |
+| Awesome Shell | Seleção de ferramentas, guias e utilitários para trabalhar no terminal. | [Link](https://github.com/alebcay/awesome-shell) |
+| Awesome Userscripts | Catálogo de scripts de navegador com links para documentação e código-fonte. | [Link](https://github.com/awesome-scripts/awesome-userscripts) |
 | Awesome Viewer | Clique para explorar uma das listas incríveis abaixo. | [Link](https://awesome.digitalbunker.dev/) |
 | ❤️ AwesomeSearch | AwesomeSearch faz com que você encontre o que deseja em listas incríveis mais rapidamente. | [Link](https://awesomelists.top/#/) |
 | Project Awesome | Lista com curadoria de listas incríveis. | [Link](https://project-awesome.org/) |
@@ -139,11 +151,16 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Bard | Descubra mais sobre o Bard, uma ferramenta colaborativa de IA desenvolvida pelo Google para ajudar a dar vida às suas ideias. | [Link](https://bard.google.com/chat) |
 | ❤️ ChatGPT | O ChatGPT é um protótipo de um chatbot com inteligência artificial desenvolvido pela OpenAI especializado em diálogo. | [Link](https://chat.openai.com/chat) |
 | Copilot | O Microsoft Copilot aproveita o poder da IA para aumentar a produtividade, desbloquear a criatividade e ajuda você a entender melhor as informações com uma experiência de chat simples. | [Link](https://copilot.microsoft.com/?wlexpsignin=1) |
+| DuckDB VSS | Extensão experimental do DuckDB que cria índices vetoriais HNSW para consultas por similaridade. | [Link](https://duckdb.org/docs/stable/core_extensions/vss) |
 | Free LLM API Hub | Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste: limites, se pedem cartão ou telefone e a data em que cada entrada foi verificada. Site e API JSON gratuitos, sem conta. | [Link](https://freellmapihub.com) |
 | Health Vietnam | Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021). | [Link](https://github.com/healthvietnam/healthvietnam.com) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
 | Kits AI | Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
+| Langfuse | Observabilidade e avaliação de aplicações de IA, com rastreamento de chamadas, métricas e gestão de prompts. | [Link](https://github.com/langfuse/langfuse) |
+| Ollama | Executa e serve modelos de linguagem localmente para uso pelo terminal e por aplicações. | [Link](https://github.com/ollama/ollama) |
+| Open WebUI | Interface web auto-hospedável para conversar com modelos locais ou provedores compatíveis e consultar documentos. | [Link](https://github.com/open-webui/open-webui) |
 | Phind | Mecanismo de busca de IA desenvolvido para desenvolvedores. | [Link](https://www.phind.com/search?home=true) |
+| Qdrant | Banco de dados vetorial com filtros por metadados, útil para busca semântica e recuperação de documentos em aplicações RAG. | [Link](https://github.com/qdrant/qdrant) |
 | ❤️ Theres an ai for that | Encontre e compare os melhores aplicativos e serviços de IA para diversos fins, como compras, escrita, jogos, marketing e muito mais. | [Link](https://theresanaiforthat.com/) |
 | ZeroGPT | Ferramenta que detecta e destaca conteúdo gerado por IA como Chat GPT, GPT 4 e Bard em seu texto. | [Link](https://www.zerogpt.com/) |
 
@@ -295,6 +312,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 | Nome         | Descrição     | Site |
 |--------------|-----------|------------|
+| Atuin | Histórico de comandos pesquisável entre sessões de terminal, com sincronização opcional. | [Link](https://github.com/atuinsh/atuin) |
 | .NET Fiddle | Codifique e compartilhe projetos C# online. | [Link](https://dotnetfiddle.net/) |
 | 1PageRank | Ranqueie seu site nos mecanismos de buscas e aprenda com a concorrência. | [Link](http://www.1pagerank.com/) |
 | 4Devs | Ferramentas online gratuitas, geradores de cpf, conta bancária, pessoas, CNPJ, CEP, RG, validadores, encoders e muitas outras. | [Link](https://www.4devs.com.br/) |
@@ -369,6 +387,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Pythonium | Caixa de ferramentas dedicada ao Python: verificador de código, testador de expressões regulares, API mock, gerador de dados e muito mais. | [Link](https://pythonium.net/) |
 | React Dev Tools | Ferramenta para debug do ReactJS. | [Link](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) |
 | React Hook Form | Valide seus formulários de projetos que utilizam React ou React Native. | [Link](https://react-hook-form.com/) |
+| Rectangle | Organiza janelas no macOS com atalhos de teclado e áreas de encaixe. | [Link](https://github.com/rxhanson/Rectangle) |
 | Refactoring Guru | Padrões de projetos "Design patterns". | [Link](https://refactoring.guru/pt-br/design-patterns) |
 | RelaX | Crie expressões algébricas relacionais de consultas. | [Link](http://dbis-uibk.github.io/relax/index.htm) |
 | Responsive | Teste a responsividade do seu site. | [Link](http://www.codeorama.com/responsive/) |
@@ -386,11 +405,42 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Wedsites | Liste suas atividades e acompanhe seu progresso. | [Link](https://wedsites.com/) |
 | WordPress | Criação de blogs. | [Link](https://wordpress.org/) |
 | XML Sitemaps | Criador de sitemaps.xml. | [Link](https://www.xml-sitemaps.com/) |
+| zoxide | Navega para diretórios frequentes com um comando que aprende com o histórico de uso. | [Link](https://github.com/ajeetdsouza/zoxide) |
+
+## Self-hosting e contêineres
+
+| Nome | Descrição | Site |
+| --- | --- | --- |
+| Awesome Selfhosted | Catálogo de serviços que você pode hospedar na própria infraestrutura, organizado por categoria. | [Link](https://awesome-selfhosted.net/) |
+| Coolify | Plataforma auto-hospedável para publicar aplicações, sites estáticos, serviços e bancos de dados. | [Link](https://github.com/coollabsio/coolify) |
+| Dozzle | Interface web para acompanhar logs de contêineres Docker em tempo real. | [Link](https://github.com/amir20/dozzle) |
+| Immich | Servidor de fotos e vídeos com backup pelo celular e organização de álbuns. | [Link](https://immich.app/) |
+| Lazydocker | Interface de terminal para acompanhar logs e gerenciar contêineres, imagens e serviços Docker Compose. | [Link](https://github.com/jesseduffield/lazydocker) |
+| Paperless-ngx | Organiza documentos digitalizados e usa OCR para tornar o conteúdo pesquisável. | [Link](https://github.com/paperless-ngx/paperless-ngx) |
+
+## Arquitetura e entrevistas técnicas
+
+| Nome | Descrição | Site |
+| --- | --- | --- |
+| Front End Interview Handbook | Guia de preparação para entrevistas front-end com perguntas de HTML, CSS e JavaScript e exercícios de projeto. | [Link](https://www.frontendinterviewhandbook.com/) |
+| Google SRE Books | Livros gratuitos sobre confiabilidade, objetivos de nível de serviço, monitoramento e resposta a incidentes. | [Link](https://sre.google/books/) |
+| The System Design Primer | Material de estudo com diagramas, conceitos de arquitetura distribuída e exemplos de entrevistas de system design. | [Link](https://github.com/donnemartin/system-design-primer) |
+
+## Privacidade e segurança defensiva
+
+| Nome | Descrição | Site |
+| --- | --- | --- |
+| Cryptomator | Cria cofres locais para criptografar arquivos antes de sincronizá-los com um serviço de armazenamento. | [Link](https://cryptomator.org/) |
+| LocalSend | Transfere arquivos entre dispositivos na mesma rede local, sem precisar criar conta. | [Link](https://localsend.org/) |
+| OpenSSF Scorecard | Verifica práticas de segurança de repositórios, como proteção de branches e atualização de dependências. | [Link](https://github.com/ossf/scorecard) |
+| OWASP Cheat Sheet Series | Guias de implementação segura sobre autenticação, controle de acesso, validação de entradas e gestão de segredos. | [Link](https://cheatsheetseries.owasp.org/) |
+| OWASP Dependency-Check | Analisa dependências de um projeto e aponta versões associadas a vulnerabilidades conhecidas. | [Link](https://owasp.org/projects/dependency-check) |
 
 ## 📇 Cheat Sheets.
 
 | Nome         | Descrição     | Site |
 |--------------|-----------|------------|
+| Awesome Cheatsheets — Docker | Referência rápida de comandos para consultar imagens, contêineres, volumes e redes. | [Link](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/tools/docker.sh) |
 | CSS Reference | Ele apresenta as propriedades mais populares e as explica com exemplos ilustrados e animados. | [Link](https://cssreference.io/) |
 | ❤️ Dev Hints | Coleção de CheatSheets. | [Link](https://devhints.io) |
 | Emmet Documentation | Com Emmet, você pode escrever rapidamente um monte de código, agrupar código com novas tags, percorrer e selecionar partes de código importantes e muito mais! | [Link](https://docs.emmet.io/cheat-sheet/) |
@@ -542,8 +592,10 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | R | Linguagem de programação com foco em matemática, estatística, ciência de dados e aprendizagem de máquina. | [Link](https://cran.r-project.org/) |
 | ❤️ Ruby | Linguagem de programação de multiparadigma e tipagem dinâmica | [Link](https://www.ruby-lang.org/pt/) |
 | Rust | Linguagem estáticamente tipada para sistemas rápidos, concorrentes, de baixo nível e seguros. | [Link](https://www.rust-lang.org/pt-BR/) |
+| Rustlings | Exercícios curtos no terminal para praticar a leitura e a escrita de Rust, com feedback do compilador. | [Link](https://github.com/rust-lang/rustlings) |
 | Swift | Criada pela Apple para principalmente desenvolvimento de apps para iPhone.| [Link](https://www.apple.com/br/swift/) |
 | Scala | Linguagem de programação moderna, multi-paradigma, concisa, elegante e com tipagem segura. | [Link](https://www.scala-lang.org/) |
+| The Rust Programming Language | Livro oficial e gratuito sobre Rust, com exemplos progressivos de ownership, tratamento de erros e concorrência. | [Link](https://doc.rust-lang.org/book/) |
 | Visual Basic | Linguagem de programação da Microsoft (com IDE gráfica). | [Link](https://docs.microsoft.com/pt-br/dotnet/visual-basic/) |
 
 ## 📕 Guia de Estilo.
@@ -1123,6 +1175,8 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Brainly++ | Remove a limitação de ver respostas no Brainly. | [Link](https://greasyfork.org/pt-BR/scripts/430355-brainly) |
 | Endless Google | Carregue automaticamente mais resultados de pesquisa no final do documento. | [Link](https://openuserjs.org/scripts/tumpio/Endless_Google) |
 | Enhance twitch | Bônus de reivindicação de clique automaticamente (pontos e momentos do canal), mostre imagens/vídeo no bate. | [Link](https://greasyfork.org/en/scripts/375467-enhance-twitch) |
+| GitHub Commit Labels | Destaca prefixos de Conventional Commits com rótulos visuais nas listas de commits do GitHub. | [Link](https://github.com/nazdridoy/github-commit-labels) |
+| GitHub Sort Content | Permite ordenar tabelas e listas na interface do GitHub. | [Link](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content) |
 | Google Search Extra Buttons | Adicionar botões (passado 1/2/3 dias, semanas, pesquisa em PDF etc.) para a página de pesquisa do Google. | [Link](https://greasyfork.org/en/scripts/7543-google-search-extra-buttons) |
 | Instagram Download Button | Adicione o botão de download e o botão Abrir para baixar ou abrir a imagem e a mídia nas postagens, histórias e destaques no Instagram. | [Link](https://greasyfork.org/en/scripts/406535-instagram-download-button) |
 | KudoAI | Trazendo IA de ponta para as massas. | [Link](https://github.com/KudoAI) |

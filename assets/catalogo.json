@@ -21,9 +21,37 @@
     "origem": "README.md"
   },
   {
+    "nome": "Awesome Docker",
+    "descricao": "Curadoria de ferramentas, guias e projetos para trabalhar com Docker e contêineres.",
+    "url": "https://github.com/veggiemonk/awesome-docker",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
     "nome": "Awesome Indexed",
     "descricao": "Ótimo para descobrir e encontrar alternativas.",
     "url": "https://awesome-indexed.mathew-davies.co.uk/",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Interview Questions",
+    "descricao": "Coleção de perguntas de entrevistas técnicas por linguagem, framework e assunto.",
+    "url": "https://github.com/DopplerHQ/awesome-interview-questions",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome LLM Apps",
+    "descricao": "Exemplos de aplicações de IA generativa, com agentes, busca em documentos e execução local.",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Mac",
+    "descricao": "Catálogo de aplicativos para macOS organizado por finalidade, com ferramentas para desenvolvimento e produtividade.",
+    "url": "https://github.com/jaywcjlove/awesome-mac",
     "categoria": "Awesome Lists",
     "origem": "README.md"
   },
@@ -45,6 +73,41 @@
     "nome": "Awesome Piracy",
     "descricao": "Uma lista com curadoria sobre 🏴‍☠️.",
     "url": "https://official-awesome-piracy.vercel.app/",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Privacy",
+    "descricao": "Diretório de ferramentas e alternativas voltadas à privacidade, organizado por tipo de serviço.",
+    "url": "https://github.com/pluja/awesome-privacy",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Rust",
+    "descricao": "Coleção de bibliotecas, ferramentas e materiais de estudo do ecossistema Rust.",
+    "url": "https://github.com/rust-unofficial/awesome-rust",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Scalability",
+    "descricao": "Artigos e estudos de caso sobre arquitetura, desempenho e confiabilidade de sistemas em larga escala.",
+    "url": "https://github.com/binhnguyennus/awesome-scalability",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Shell",
+    "descricao": "Seleção de ferramentas, guias e utilitários para trabalhar no terminal.",
+    "url": "https://github.com/alebcay/awesome-shell",
+    "categoria": "Awesome Lists",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Userscripts",
+    "descricao": "Catálogo de scripts de navegador com links para documentação e código-fonte.",
+    "url": "https://github.com/awesome-scripts/awesome-userscripts",
     "categoria": "Awesome Lists",
     "origem": "README.md"
   },
@@ -214,6 +277,18 @@
     "origem": "README.md"
   },
   {
+    "nome": "DuckDB VSS",
+    "descricao": "Extensão experimental do DuckDB que cria índices vetoriais HNSW para consultas por similaridade.",
+    "url": "https://duckdb.org/docs/stable/core_extensions/vss",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ],
+    "nivel": "intermediário",
+    "acesso": "gratuito"
+  },
+  {
     "nome": "Free LLM API Hub",
     "descricao": "Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste: limites, se pedem cartão ou telefone e a data em que cada entrada foi verificada. Site e API JSON gratuitos, sem conta.",
     "url": "https://freellmapihub.com",
@@ -248,11 +323,56 @@
     "origem": "README.md"
   },
   {
+    "nome": "Langfuse",
+    "descricao": "Observabilidade e avaliação de aplicações de IA, com rastreamento de chamadas, métricas e gestão de prompts.",
+    "url": "https://github.com/langfuse/langfuse",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ],
+    "nivel": "intermediário",
+    "acesso": "freemium"
+  },
+  {
+    "nome": "Ollama",
+    "descricao": "Executa e serve modelos de linguagem localmente para uso pelo terminal e por aplicações.",
+    "url": "https://github.com/ollama/ollama",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ],
+    "acesso": "gratuito"
+  },
+  {
+    "nome": "Open WebUI",
+    "descricao": "Interface web auto-hospedável para conversar com modelos locais ou provedores compatíveis e consultar documentos.",
+    "url": "https://github.com/open-webui/open-webui",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ]
+  },
+  {
     "nome": "Phind",
     "descricao": "Mecanismo de busca de IA desenvolvido para desenvolvedores.",
     "url": "https://www.phind.com/search?home=true",
     "categoria": "Inteligência Artificial",
     "origem": "README.md"
+  },
+  {
+    "nome": "Qdrant",
+    "descricao": "Banco de dados vetorial com filtros por metadados, útil para busca semântica e recuperação de documentos em aplicações RAG.",
+    "url": "https://github.com/qdrant/qdrant",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ],
+    "nivel": "intermediário",
+    "acesso": "freemium"
   },
   {
     "nome": "❤️ Theres an ai for that",
@@ -1018,6 +1138,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Atuin",
+    "descricao": "Histórico de comandos pesquisável entre sessões de terminal, com sincronização opcional.",
+    "url": "https://github.com/atuinsh/atuin",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": ".NET Fiddle",
     "descricao": "Codifique e compartilhe projetos C# online.",
     "url": "https://dotnetfiddle.net/",
@@ -1536,6 +1663,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Rectangle",
+    "descricao": "Organiza janelas no macOS com atalhos de teclado e áreas de encaixe.",
+    "url": "https://github.com/rxhanson/Rectangle",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "Refactoring Guru",
     "descricao": "Padrões de projetos \"Design patterns\".",
     "url": "https://refactoring.guru/pt-br/design-patterns",
@@ -1652,6 +1786,118 @@
     "descricao": "Criador de sitemaps.xml.",
     "url": "https://www.xml-sitemaps.com/",
     "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
+    "nome": "zoxide",
+    "descricao": "Navega para diretórios frequentes com um comando que aprende com o histórico de uso.",
+    "url": "https://github.com/ajeetdsouza/zoxide",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Selfhosted",
+    "descricao": "Catálogo de serviços que você pode hospedar na própria infraestrutura, organizado por categoria.",
+    "url": "https://awesome-selfhosted.net/",
+    "categoria": "Self-hosting e contêineres",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Coolify",
+    "descricao": "Plataforma auto-hospedável para publicar aplicações, sites estáticos, serviços e bancos de dados.",
+    "url": "https://github.com/coollabsio/coolify",
+    "categoria": "Self-hosting e contêineres",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Dozzle",
+    "descricao": "Interface web para acompanhar logs de contêineres Docker em tempo real.",
+    "url": "https://github.com/amir20/dozzle",
+    "categoria": "Self-hosting e contêineres",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Immich",
+    "descricao": "Servidor de fotos e vídeos com backup pelo celular e organização de álbuns.",
+    "url": "https://immich.app/",
+    "categoria": "Self-hosting e contêineres",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Lazydocker",
+    "descricao": "Interface de terminal para acompanhar logs e gerenciar contêineres, imagens e serviços Docker Compose.",
+    "url": "https://github.com/jesseduffield/lazydocker",
+    "categoria": "Self-hosting e contêineres",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Paperless-ngx",
+    "descricao": "Organiza documentos digitalizados e usa OCR para tornar o conteúdo pesquisável.",
+    "url": "https://github.com/paperless-ngx/paperless-ngx",
+    "categoria": "Self-hosting e contêineres",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Front End Interview Handbook",
+    "descricao": "Guia de preparação para entrevistas front-end com perguntas de HTML, CSS e JavaScript e exercícios de projeto.",
+    "url": "https://www.frontendinterviewhandbook.com/",
+    "categoria": "Arquitetura e entrevistas técnicas",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Google SRE Books",
+    "descricao": "Livros gratuitos sobre confiabilidade, objetivos de nível de serviço, monitoramento e resposta a incidentes.",
+    "url": "https://sre.google/books/",
+    "categoria": "Arquitetura e entrevistas técnicas",
+    "origem": "README.md"
+  },
+  {
+    "nome": "The System Design Primer",
+    "descricao": "Material de estudo com diagramas, conceitos de arquitetura distribuída e exemplos de entrevistas de system design.",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "categoria": "Arquitetura e entrevistas técnicas",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Cryptomator",
+    "descricao": "Cria cofres locais para criptografar arquivos antes de sincronizá-los com um serviço de armazenamento.",
+    "url": "https://cryptomator.org/",
+    "categoria": "Privacidade e segurança defensiva",
+    "origem": "README.md"
+  },
+  {
+    "nome": "LocalSend",
+    "descricao": "Transfere arquivos entre dispositivos na mesma rede local, sem precisar criar conta.",
+    "url": "https://localsend.org/",
+    "categoria": "Privacidade e segurança defensiva",
+    "origem": "README.md"
+  },
+  {
+    "nome": "OpenSSF Scorecard",
+    "descricao": "Verifica práticas de segurança de repositórios, como proteção de branches e atualização de dependências.",
+    "url": "https://github.com/ossf/scorecard",
+    "categoria": "Privacidade e segurança defensiva",
+    "origem": "README.md"
+  },
+  {
+    "nome": "OWASP Cheat Sheet Series",
+    "descricao": "Guias de implementação segura sobre autenticação, controle de acesso, validação de entradas e gestão de segredos.",
+    "url": "https://cheatsheetseries.owasp.org/",
+    "categoria": "Privacidade e segurança defensiva",
+    "origem": "README.md"
+  },
+  {
+    "nome": "OWASP Dependency-Check",
+    "descricao": "Analisa dependências de um projeto e aponta versões associadas a vulnerabilidades conhecidas.",
+    "url": "https://owasp.org/projects/dependency-check",
+    "categoria": "Privacidade e segurança defensiva",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Awesome Cheatsheets — Docker",
+    "descricao": "Referência rápida de comandos para consultar imagens, contêineres, volumes e redes.",
+    "url": "https://github.com/LeCoupa/awesome-cheatsheets/blob/master/tools/docker.sh",
+    "categoria": "Cheat Sheets",
     "origem": "README.md"
   },
   {
@@ -2572,6 +2818,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Rustlings",
+    "descricao": "Exercícios curtos no terminal para praticar a leitura e a escrita de Rust, com feedback do compilador.",
+    "url": "https://github.com/rust-lang/rustlings",
+    "categoria": "Linguagens de programação",
+    "origem": "README.md"
+  },
+  {
     "nome": "Swift",
     "descricao": "Criada pela Apple para principalmente desenvolvimento de apps para iPhone.",
     "url": "https://www.apple.com/br/swift/",
@@ -2582,6 +2835,13 @@
     "nome": "Scala",
     "descricao": "Linguagem de programação moderna, multi-paradigma, concisa, elegante e com tipagem segura.",
     "url": "https://www.scala-lang.org/",
+    "categoria": "Linguagens de programação",
+    "origem": "README.md"
+  },
+  {
+    "nome": "The Rust Programming Language",
+    "descricao": "Livro oficial e gratuito sobre Rust, com exemplos progressivos de ownership, tratamento de erros e concorrência.",
+    "url": "https://doc.rust-lang.org/book/",
     "categoria": "Linguagens de programação",
     "origem": "README.md"
   },
@@ -5907,6 +6167,20 @@
     "nome": "Enhance twitch",
     "descricao": "Bônus de reivindicação de clique automaticamente (pontos e momentos do canal), mostre imagens/vídeo no bate.",
     "url": "https://greasyfork.org/en/scripts/375467-enhance-twitch",
+    "categoria": "Userscripts",
+    "origem": "README.md"
+  },
+  {
+    "nome": "GitHub Commit Labels",
+    "descricao": "Destaca prefixos de Conventional Commits com rótulos visuais nas listas de commits do GitHub.",
+    "url": "https://github.com/nazdridoy/github-commit-labels",
+    "categoria": "Userscripts",
+    "origem": "README.md"
+  },
+  {
+    "nome": "GitHub Sort Content",
+    "descricao": "Permite ordenar tabelas e listas na interface do GitHub.",
+    "url": "https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content",
     "categoria": "Userscripts",
     "origem": "README.md"
   },

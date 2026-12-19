@@ -1,0 +1,10 @@
+{
+  "nome": "DuckDB VSS",
+  "descricao": "Extensão experimental do DuckDB que cria índices vetoriais HNSW para consultas por similaridade.",
+  "url": "https://duckdb.org/docs/stable/core_extensions/vss",
+  "idiomas": [
+    "en"
+  ],
+  "nivel": "intermediário",
+  "acesso": "gratuito"
+}
