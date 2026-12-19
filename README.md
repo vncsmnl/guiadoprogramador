@@ -36,7 +36,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 ## 📢 Para quem está começando agora.
 
-[busque no catálogo online](https://vncsmnl.github.io/guiadoprogramador/busca.html).
+[Escolha uma trilha de estudo com projeto prático](TRILHAS.md) ou [busque no catálogo online](https://vncsmnl.github.io/guiadoprogramador/busca.html).
 
 > **Não se deixe intimidar pela quantidade de informações desta compilação. Acredito que quem está começando pode usá-lo como suporte para seus estudos, ao invés de estabelecer uma meta para si.** À medida que você adquire mais conhecimento, este conteúdo se tornará mais fácil de entender e aplicar. Sempre que você tiver alguma dúvida ou quiser saber mais sobre um estudo, por favor avise.
 
