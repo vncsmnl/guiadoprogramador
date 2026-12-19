@@ -4,42 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Encontre ferramentas, cursos e outros recursos do Guia do Programador.">
-  <title>Buscar recursos | Guia do Programador</title>
+  <title>Catálogo | Guia do Programador</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/busca.css">
   <script src="assets/busca.js" defer></script>
 </head>
 <body>
-  <main>
-    <nav aria-label="Guia">
-      <a href="./">Guia do Programador</a>
-      <a href="TRILHAS.html">Trilhas de estudo</a>
-    </nav>
-    <h1>Buscar recursos</h1>
-    <form id="filtros" role="search">
-      <label class="consulta">Nome, descrição ou categoria
-        <input id="consulta" type="search" placeholder="Ex.: Python, CSS, código aberto">
-      </label>
-      <div class="opcoes">
-        <label>Categoria <select id="categoria"><option value="">Todas</option></select></label>
-        <label>Idioma <select id="idioma"><option value="">Todos</option></select></label>
-        <label>Nível
-          <select id="nivel">
-            <option value="">Todos</option>
-            <option value="iniciante">Iniciante</option>
-            <option value="intermediário">Intermediário</option>
-            <option value="avançado">Avançado</option>
-          </select>
-        </label>
-        <label>Acesso <select id="acesso"><option value="">Todos</option></select></label>
+  <a class="pular" href="#consulta">Ir para a busca</a>
+  <header class="topo">
+    <div class="margem barra">
+      <a class="marca" href="./">Guia do Programador</a>
+      <nav aria-label="Guia">
+        <a href="busca.html" aria-current="page">Catálogo</a>
+        <a href="TRILHAS.html">Trilhas de estudo</a>
+      </nav>
+    </div>
+  </header>
+  <main class="margem">
+    <div class="introducao">
+      <h1>Catálogo de recursos</h1>
+      <p>Encontre cursos, ferramentas e referências para aprender e desenvolver.</p>
+    </div>
+    <form id="filtros" role="search" aria-label="Buscar no catálogo">
+      <label class="sr-only" for="consulta">Buscar por nome, descrição ou categoria</label>
+      <div class="consulta">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.25"/><path d="m15 15 4.25 4.25"/></svg>
+        <input id="consulta" name="q" type="search" placeholder="Ex.: Python, Docker, Codex" enterkeyhint="search" disabled>
       </div>
-      <button type="reset">Limpar filtros</button>
+      <nav class="atalhos" aria-label="Categorias do catálogo">
+        <a href="?categoria=Intelig%C3%AAncia%20Artificial">Inteligência Artificial</a>
+        <a href="?categoria=Agentes%20de%20programa%C3%A7%C3%A3o%20e%20harnesses%20de%20IA">Agentes de programação</a>
+        <a href="?categoria=Self-hosting%20e%20cont%C3%AAineres">Self-hosting</a>
+        <a href="?q=cursos">Cursos</a>
+      </nav>
     </form>
-    <p id="status" role="status">Carregando catálogo…</p>
-    <ul id="resultados" aria-label="Recursos encontrados"></ul>
-    <button id="mais" type="button" hidden>Mostrar mais</button>
+    <div class="catalogo">
+      <details id="painel-filtros" class="painel-filtros">
+        <summary>Filtros <span id="total-filtros" hidden></span></summary>
+        <fieldset id="opcoes" disabled>
+          <legend class="sr-only">Filtros do catálogo</legend>
+          <label>Categoria <select id="categoria" form="filtros"><option value="">Todas</option></select></label>
+          <label>Idioma <select id="idioma" form="filtros"><option value="">Todos</option></select></label>
+          <label>Nível
+            <select id="nivel" form="filtros">
+              <option value="">Todos</option>
+              <option value="iniciante">Iniciante</option>
+              <option value="intermediário">Intermediário</option>
+              <option value="avançado">Avançado</option>
+            </select>
+          </label>
+          <label>Acesso <select id="acesso" form="filtros"><option value="">Todos</option></select></label>
+          <button id="limpar-filtros" type="reset" form="filtros" disabled>Limpar busca e filtros</button>
+        </fieldset>
+      </details>
+      <section class="resultados" aria-labelledby="titulo-resultados">
+        <div class="cabecalho-resultados">
+          <h2 id="titulo-resultados">Recursos</h2>
+          <p id="status" role="status">Carregando catálogo…</p>
+        </div>
+        <p id="sem-resultados" class="estado" hidden>Tente um termo mais curto ou amplie os filtros.</p>
+        <p id="erro" class="estado" hidden>
+          <button id="tentar" type="button">Tentar novamente</button>
+          <a href="./">Consultar o guia</a>
+        </p>
+        <ul id="resultados" aria-label="Recursos encontrados"></ul>
+        <button id="mais" type="button" hidden>Mostrar mais recursos</button>
+      </section>
+    </div>
     <noscript>
-      <style>#filtros, #status { display: none; }</style>
+      <style>#filtros, .catalogo { display: none; }</style>
       <p>Ative o JavaScript para usar a busca ou consulte o <a href="./">guia</a> e a <a href="CURSOS.html">lista de cursos</a>.</p>
     </noscript>
   </main>
