@@ -3991,6 +3991,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "PepeHost",
+    "descricao": "Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias. Código PEPEHOST10 dá +10% de saldo em cada recarga",
+    "url": "https://pepehost.eu/en/",
+    "categoria": "Ferramentas para hospedar seu site",
+    "origem": "README.md"
+  },
+  {
     "nome": "Surge",
     "descricao": "Hospedagem gratuita para páginas estáticas",
     "url": "https://surge.sh/",
