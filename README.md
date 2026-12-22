@@ -797,6 +797,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Netlify | Hospedagem para sites estáticos que combina implantação global, integração contínua e HTTPS automático | [Link](https://www.netlify.com/) |
 | One.com | Serviços gerais digitais (incluindo hospedagem de sites) | [Link](https://www.one.com/pt-BR/) |
 | Oracle Cloud | Serviço de aluguel de servidores da Oracle | [Link](https://www.oracle.com/br/cloud/) |
+| PepeHost | Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias. Código PEPEHOST10 dá +10% de saldo em cada recarga | [Link](https://pepehost.eu/en/) |
 | Surge | Hospedagem gratuita para páginas estáticas | [Link](https://surge.sh/) |
 | Umbler | Hospedagem compartilhada, cloud computing sob taxação de uso | [Link](https://www.umbler.com/br) |
 | ❤️ Vercel | Hospedagem grátis de sites estáticos e serveless | [Link](https://vercel.com/) |
