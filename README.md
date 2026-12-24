@@ -777,6 +777,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | ❤️ Amazon Web Services | Serviço de aluguel de servidores e outros serviços | [Link](https://aws.amazon.com/pt/) |
 | Award Space | Hospedagem gratuita na web + um subdomínio gratuito, PHP, MySQL, instalador de aplicativo, envio de e-mail e sem anúncios | [Link](https://www.awardspace.com/) |
 | BlueHost | Empresa americana de hospedagem de sites | [Link](https://www.bluehost.com/) |
+| BrewPage | Hospedagem gratuita e temporária de páginas HTML, Markdown e sites estáticos: publica pelo site, pela API ou por agentes de IA e devolve um link HTTPS, sem cadastro | [Link](https://brewpage.app/) |
 | Buddy | Hospedagem de aplicações e sites com pipelines de CI/CD, repositórios Git e domínios | [Link](https://buddy.works) |
 | Byet | Hospedagem Gratuita e Serviços de Hospedagem Premium. | [Link](https://byet.host/) |
 | deed.page | Hospedagem estática gratuita: publica um arquivo HTML ou uma pasta em um link permanente com um único comando curl, sem cadastro, e funciona com agentes de IA | [Link](https://deed.page/) |

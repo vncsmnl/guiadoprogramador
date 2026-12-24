@@ -3851,6 +3851,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "BrewPage",
+    "descricao": "Hospedagem gratuita e temporária de páginas HTML, Markdown e sites estáticos: publica pelo site, pela API ou por agentes de IA e devolve um link HTTPS, sem cadastro",
+    "url": "https://brewpage.app/",
+    "categoria": "Ferramentas para hospedar seu site",
+    "origem": "README.md"
+  },
+  {
     "nome": "Buddy",
     "descricao": "Hospedagem de aplicações e sites com pipelines de CI/CD, repositórios Git e domínios",
     "url": "https://buddy.works",
