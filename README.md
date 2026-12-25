@@ -452,6 +452,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Wedsites | Liste suas atividades e acompanhe seu progresso. | [Link](https://wedsites.com/) |
 | WordPress | Criação de blogs. | [Link](https://wordpress.org/) |
 | XML Sitemaps | Criador de sitemaps.xml. | [Link](https://www.xml-sitemaps.com/) |
+| ZeroLog Pipeline Converter | Converte pipelines de CI/CD entre GitHub Actions, GitLab CI, Jenkins e outras plataformas direto no navegador, sem cadastro. | [Link](https://pipeline-converter.zerolog.ch/) |
 | zoxide | Navega para diretórios frequentes com um comando que aprende com o histórico de uso. | [Link](https://github.com/ajeetdsouza/zoxide) |
 
 ## Self-hosting e contêineres
