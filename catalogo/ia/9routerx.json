@@ -1,0 +1,5 @@
+{
+  "nome": "9RouterX",
+  "descricao": "Gateway LLM self-hosted em binário único Go (MIT) com painel local, tradução entre APIs OpenAI, Anthropic e Gemini, 248 modelos gratuitos em 37 provedores, failover automático e compressão reversível de contexto para Claude Code, Cursor, Cline e Codex.",
+  "url": "https://9routerx.yanstd.dev/"
+}
