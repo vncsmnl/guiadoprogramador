@@ -822,6 +822,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | One Page Love | Sites, modelos e recursos de uma página. | [Link](https://onepagelove.com/) |
 | Pinterest | Veja, faça, experimente, crie. A melhor parte do Pinterest é descobrir coisas e ideias novas de pessoas do mundo todo. | [Link](https://br.pinterest.com/) |
 | Product Hunt | É um lugar para os entusiastas de produtos compartilharem e conhecerem os mais recentes aplicativos móveis, sites, projetos de hardware e criações de tecnologia. | [Link](https://www.producthunt.com/) |
+| Refto Explore | Galeria com curadoria de sites, para navegar por páginas reais em busca de referências de layout, cores e tipografia. Em inglês. | [Link](https://refto.one/explore) |
 | Sitesee | Uma galeria com curadoria de sites bonitos e modernos. | [Link](https://sitesee.co/) |
 
 ## 📮 Banco de imagens gratuitas.
