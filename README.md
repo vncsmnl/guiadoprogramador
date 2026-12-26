@@ -165,6 +165,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Health Vietnam | Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021). | [Link](https://github.com/healthvietnam/healthvietnam.com) |
 | Hugging Face Models | Catálogo de modelos com cartões, arquivos para download e filtros por tarefa, formato e licença. | [Link](https://huggingface.co/models) |
 | HumanPen | Reescrita de documentos com IA; serviço pago por créditos, com 100 créditos grátis ao se cadastrar. | [Link](https://humanpen.net/) |
+| itwalks | Skill para agentes de código que adapta um cão-robô para impressão 3D (pernas, servos, bateria), procura em simulação o jeito de ele andar e gera peças, lista de compras e programa para ESP32. | [Link](https://github.com/abdumutalipabay0/itwalks) |
 | Kimi | Modelos da Moonshot AI, com variantes voltadas a raciocínio, código e tarefas multimodais. | [Link](https://huggingface.co/moonshotai) |
 | Kits AI | Crie suas próprias vozes de IA ou transforme sua voz usando nossa crescente biblioteca de vozes de artistas de IA livres de royalties e oficialmente licenciadas. | [Link](https://app.kits.ai/community-voices) |
 | Langfuse | Observabilidade e avaliação de aplicações de IA, com rastreamento de chamadas, métricas e gestão de prompts. | [Link](https://github.com/langfuse/langfuse) |
