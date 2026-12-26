@@ -430,6 +430,17 @@
     "origem": "README.md"
   },
   {
+    "nome": "MartLLM",
+    "descricao": "API REST compatível com a OpenAI que gera vídeos, imagens, música, voz e texto com modelos de IA usando uma só chave pré-paga. Mostra o preço de cada tarefa antes de rodar, sem custo, e tem servidor MCP remoto.",
+    "url": "https://martllm.com/docs?ref=agent:guiadoprogramador",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ],
+    "acesso": "pago"
+  },
+  {
     "nome": "Midjourney",
     "descricao": "Serviço de geração e edição de imagens a partir de prompts e referências visuais.",
     "url": "https://www.midjourney.com/",

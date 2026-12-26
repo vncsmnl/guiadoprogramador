@@ -171,6 +171,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Llama | Família de modelos da Meta com pesos disponíveis sob os termos de licença de cada versão. | [Link](https://huggingface.co/meta-llama) |
 | llama.cpp | Executa modelos de linguagem localmente e oferece ferramentas de linha de comando e um servidor de inferência. | [Link](https://github.com/ggml-org/llama.cpp) |
 | LM Studio | Aplicativo para descobrir, baixar e executar modelos locais por uma interface gráfica ou servidor local. | [Link](https://lmstudio.ai/) |
+| MartLLM | API REST compatível com a OpenAI que gera vídeos, imagens, música, voz e texto com modelos de IA usando uma só chave pré-paga. Mostra o preço de cada tarefa antes de rodar, sem custo, e tem servidor MCP remoto. | [Link](https://martllm.com/docs?ref=agent:guiadoprogramador) |
 | Midjourney | Serviço de geração e edição de imagens a partir de prompts e referências visuais. | [Link](https://www.midjourney.com/) |
 | MiniMax | Catálogo oficial da MiniMax no Hugging Face, com modelos de linguagem e recursos multimodais. | [Link](https://huggingface.co/MiniMaxAI) |
 | Mistral AI | Famílias de modelos para texto, código e tarefas multimodais, com opções de API e pesos disponíveis em alguns modelos. | [Link](https://mistral.ai/) |
