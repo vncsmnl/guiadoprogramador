@@ -363,6 +363,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | .NET Fiddle | Codifique e compartilhe projetos C# online. | [Link](https://dotnetfiddle.net/) |
 | 1PageRank | Ranqueie seu site nos mecanismos de buscas e aprenda com a concorrência. | [Link](http://www.1pagerank.com/) |
 | 4Devs | Ferramentas online gratuitas, geradores de cpf, conta bancária, pessoas, CNPJ, CEP, RG, validadores, encoders e muitas outras. | [Link](https://www.4devs.com.br/) |
+| Agent Parts | Gera exemplos de requisições para as APIs de busca da Exa, Tavily e Brave em cURL, Python e Node.js, sem enviar a consulta. | [Link](https://agentparts.dev/data/web-search-requests/) |
 | AllRatesToday | API de taxas de câmbio com as taxas de referência do BCE, sem chave e com CORS aberto. | [Link](https://allratestoday.com/open-api/) |
 | ❤️ Any API | Diretório gratuito com APIs públicas. | [Link](https://any-api.com/) |
 | Autoprefixer CSS | Transpile código CSS atual para código CSS com maior cobertura de navegadores antigos. | [Link](http://autoprefixer.github.io/) |

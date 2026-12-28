@@ -1443,6 +1443,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Agent Parts",
+    "descricao": "Gera exemplos de requisições para as APIs de busca da Exa, Tavily e Brave em cURL, Python e Node.js, sem enviar a consulta.",
+    "url": "https://agentparts.dev/data/web-search-requests/",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "AllRatesToday",
     "descricao": "API de taxas de câmbio com as taxas de referência do BCE, sem chave e com CORS aberto.",
     "url": "https://allratestoday.com/open-api/",
