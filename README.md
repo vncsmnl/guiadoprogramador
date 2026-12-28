@@ -452,6 +452,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Wedsites | Liste suas atividades e acompanhe seu progresso. | [Link](https://wedsites.com/) |
 | WordPress | Criação de blogs. | [Link](https://wordpress.org/) |
 | XML Sitemaps | Criador de sitemaps.xml. | [Link](https://www.xml-sitemaps.com/) |
+| Zipline | Executa jobs do GitHub Actions em máquinas Linux de 2 a 64 vCPUs, com 12.000 minutos de vCPU gratuitos por mês e cobrança por uso depois disso. | [Link](https://zipline.fast/) |
 | zoxide | Navega para diretórios frequentes com um comando que aprende com o histórico de uso. | [Link](https://github.com/ajeetdsouza/zoxide) |
 
 ## Self-hosting e contêineres
