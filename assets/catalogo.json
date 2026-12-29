@@ -238,6 +238,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "9RouterX",
+    "descricao": "Gateway auto-hospedável para modelos de linguagem, com painel local, compatibilidade com APIs da OpenAI, Anthropic e Gemini, failover e compactação de contexto.",
+    "url": "https://9routerx.yanstd.dev/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "AITrustList",
     "descricao": "Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro.",
     "url": "https://aitrustlist.com/",
