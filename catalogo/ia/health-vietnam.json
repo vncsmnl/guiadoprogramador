@@ -1,0 +1,9 @@
+{
+  "nome": "Health Vietnam",
+  "descricao": "Diretório médico em 15 idiomas com 5 skills `SKILL.md`, servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`, 6 ferramentas de leitura) e 41 calculadoras clínicas gratuitas (16 ferramentas principais e triagens como IMC OMS Ásia-Pacífico e eGFR CKD-EPI 2021).",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "idiomas": [
+    "pt",
+    "multilíngue"
+  ]
+}

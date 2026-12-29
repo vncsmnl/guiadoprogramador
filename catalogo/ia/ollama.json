@@ -1,0 +1,9 @@
+{
+  "nome": "Ollama",
+  "descricao": "Executa e serve modelos de linguagem localmente para uso pelo terminal e por aplicações.",
+  "url": "https://github.com/ollama/ollama",
+  "idiomas": [
+    "en"
+  ],
+  "acesso": "gratuito"
+}

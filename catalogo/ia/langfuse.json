@@ -1,0 +1,10 @@
+{
+  "nome": "Langfuse",
+  "descricao": "Observabilidade e avaliação de aplicações de IA, com rastreamento de chamadas, métricas e gestão de prompts.",
+  "url": "https://github.com/langfuse/langfuse",
+  "idiomas": [
+    "en"
+  ],
+  "nivel": "intermediário",
+  "acesso": "freemium"
+}

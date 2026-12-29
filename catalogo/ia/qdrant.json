@@ -1,0 +1,10 @@
+{
+  "nome": "Qdrant",
+  "descricao": "Banco de dados vetorial com filtros por metadados, útil para busca semântica e recuperação de documentos em aplicações RAG.",
+  "url": "https://github.com/qdrant/qdrant",
+  "idiomas": [
+    "en"
+  ],
+  "nivel": "intermediário",
+  "acesso": "freemium"
+}
