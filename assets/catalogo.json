@@ -3692,6 +3692,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "PDFFields Markdown to PDF",
+    "descricao": "Converte arquivos Markdown, como READMEs e documentação técnica, em PDF no navegador. A prévia é gratuita e o download exige assinatura.",
+    "url": "https://www.pdffields.com/markdown-to-pdf",
+    "categoria": "Sites e Ferramentas que todo DEV precisa conhecer",
+    "origem": "README.md"
+  },
+  {
     "nome": "ReadMe",
     "descricao": "Editor simples permite que você adicione e personalize rapidamente todas as seções necessárias para o leia-me do seu projeto.",
     "url": "https://readme.so/",
