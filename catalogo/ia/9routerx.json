@@ -1,0 +1,5 @@
+{
+  "nome": "9RouterX",
+  "descricao": "Gateway auto-hospedável para modelos de linguagem, com painel local, compatibilidade com APIs da OpenAI, Anthropic e Gemini, failover e compactação de contexto.",
+  "url": "https://9routerx.yanstd.dev/"
+}

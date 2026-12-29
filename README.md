@@ -147,6 +147,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 
 | Nome | Descrição | Site |
 | --- | --- | --- |
+| 9RouterX | Gateway auto-hospedável para modelos de linguagem, com painel local, compatibilidade com APIs da OpenAI, Anthropic e Gemini, failover e compactação de contexto. | [Link](https://9routerx.yanstd.dev/) |
 | AITrustList | Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro. | [Link](https://aitrustlist.com/) |
 | Arena AI | Compara respostas de modelos em duelos e publica classificações por tipo de tarefa. | [Link](https://arena.ai/) |
 | Awesome Embodied AI | Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica. | [Link](https://github.com/fendouai/awesome-embodied-ai) |
@@ -171,7 +172,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Llama | Família de modelos da Meta com pesos disponíveis sob os termos de licença de cada versão. | [Link](https://huggingface.co/meta-llama) |
 | llama.cpp | Executa modelos de linguagem localmente e oferece ferramentas de linha de comando e um servidor de inferência. | [Link](https://github.com/ggml-org/llama.cpp) |
 | LM Studio | Aplicativo para descobrir, baixar e executar modelos locais por uma interface gráfica ou servidor local. | [Link](https://lmstudio.ai/) |
-| MartLLM | API REST compatível com a OpenAI que gera vídeos, imagens, música, voz e texto com modelos de IA usando uma só chave pré-paga. Mostra o preço de cada tarefa antes de rodar, sem custo, e tem servidor MCP remoto. | [Link](https://martllm.com/docs?ref=agent:guiadoprogramador) |
+| MartLLM | API REST compatível com a OpenAI que gera vídeos, imagens, música, voz e texto com modelos de IA usando uma só chave pré-paga. Mostra o preço de cada tarefa antes de rodar, sem custo, e tem servidor MCP remoto. | [Link](https://martllm.com/docs) |
 | Midjourney | Serviço de geração e edição de imagens a partir de prompts e referências visuais. | [Link](https://www.midjourney.com/) |
 | MiniMax | Catálogo oficial da MiniMax no Hugging Face, com modelos de linguagem e recursos multimodais. | [Link](https://huggingface.co/MiniMaxAI) |
 | Mistral AI | Famílias de modelos para texto, código e tarefas multimodais, com opções de API e pesos disponíveis em alguns modelos. | [Link](https://mistral.ai/) |
@@ -268,6 +269,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Text Pop 3D | Cria efeitos de texto 3D. | [Link](https://textpop3d.web.app/) |
 | UI Deck | Modelo de página de destino HTML gratuitos e premium, temas de bootstrap, modelos de React, modelos de Tailwind, modelos de site HTML, e kits de interface de usuário. | [Link](https://uideck.com) |
 | ❤️ Uiverse | Rede social de elementos de interfaces. | [Link](https://uiverse.io/) |
+| Z-AX Seletor de cores | Seletor de cores no navegador: código HEX, RGB e HSL em tempo real, cores que combinam, tons e contraste. Sem cadastro. | [Link](https://z-ax.com/pt/hexcolor/) |
 
 ## 🎮 Sites para aprender a programar jogando.
 
@@ -423,6 +425,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Liveweave | Codifique projetos HTML, CSS e JS. | [Link](https://liveweave.com/) |
 | Lorem Ipsum | Gerador de texto fictício. | [Link](https://br.lipsum.com/) |
 | Mapbox | Mapas e localização para desenvolvedores. | [Link](https://www.mapbox.com/) |
+| MaxGrowth AI Crawler Checker | Verifica gratuitamente e sem cadastro como 22 bots de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot e outros) interpretam o `robots.txt` e o `/llms.txt` do seu site. | [Link](https://maxgrowth.ai/en/research/ai-crawler-checker.html) |
 | Memcached | Melhore o desempenho de seu website com cache. | [Link](https://memcached.org/) |
 | Mockaroo | Gerador de dados para testes. | [Link](https://www.mockaroo.com/) |
 | Mockium | Gerador de dados para testes. | [Link](https://softwium.com/mockium/) |
@@ -453,6 +456,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Wedsites | Liste suas atividades e acompanhe seu progresso. | [Link](https://wedsites.com/) |
 | WordPress | Criação de blogs. | [Link](https://wordpress.org/) |
 | XML Sitemaps | Criador de sitemaps.xml. | [Link](https://www.xml-sitemaps.com/) |
+| ZeroLog Pipeline Converter | Converte pipelines de CI/CD entre GitHub Actions, GitLab CI, Jenkins e outras plataformas direto no navegador, sem cadastro. | [Link](https://pipeline-converter.zerolog.ch/) |
 | zoxide | Navega para diretórios frequentes com um comando que aprende com o histórico de uso. | [Link](https://github.com/ajeetdsouza/zoxide) |
 
 ## Self-hosting e contêineres
@@ -778,6 +782,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | ❤️ Amazon Web Services | Serviço de aluguel de servidores e outros serviços | [Link](https://aws.amazon.com/pt/) |
 | Award Space | Hospedagem gratuita na web + um subdomínio gratuito, PHP, MySQL, instalador de aplicativo, envio de e-mail e sem anúncios | [Link](https://www.awardspace.com/) |
 | BlueHost | Empresa americana de hospedagem de sites | [Link](https://www.bluehost.com/) |
+| BrewPage | Hospedagem gratuita e temporária de páginas HTML, Markdown e sites estáticos: publica pelo site, pela API ou por agentes de IA e devolve um link HTTPS, sem cadastro | [Link](https://brewpage.app/) |
 | Buddy | Hospedagem de aplicações e sites com pipelines de CI/CD, repositórios Git e domínios | [Link](https://buddy.works) |
 | Byet | Hospedagem Gratuita e Serviços de Hospedagem Premium. | [Link](https://byet.host/) |
 | deed.page | Hospedagem estática gratuita: publica um arquivo HTML ou uma pasta em um link permanente com um único comando curl, sem cadastro, e funciona com agentes de IA | [Link](https://deed.page/) |
@@ -798,6 +803,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Netlify | Hospedagem para sites estáticos que combina implantação global, integração contínua e HTTPS automático | [Link](https://www.netlify.com/) |
 | One.com | Serviços gerais digitais (incluindo hospedagem de sites) | [Link](https://www.one.com/pt-BR/) |
 | Oracle Cloud | Serviço de aluguel de servidores da Oracle | [Link](https://www.oracle.com/br/cloud/) |
+| PepeHost | Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias. | [Link](https://pepehost.eu/en/) |
 | Surge | Hospedagem gratuita para páginas estáticas | [Link](https://surge.sh/) |
 | Umbler | Hospedagem compartilhada, cloud computing sob taxação de uso | [Link](https://www.umbler.com/br) |
 | ❤️ Vercel | Hospedagem grátis de sites estáticos e serveless | [Link](https://vercel.com/) |
@@ -816,6 +822,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Deviant Art | DeviantArt é onde a arte e a comunidade prosperam. Explore mais de 350 milhões de peças de arte enquanto se conecta a outros artistas e entusiastas da arte. | [Link](https://www.deviantart.com/) |
 | Dribbble | Explore os principais portfólios de design do mundo. | [Link](https://dribbble.com/) |
 | DebutPin | Plataforma gratuita de lançamento para makers indie: publique seu produto, receba votos e colecione pins permanentes. | [Link](https://debutpin.com/) |
+| FinderLaunch | Plataforma de lançamento e diretório de novos produtos, com votos, comentários e ranking semanal. O lançamento gratuito vai ao ar 65 dias ou mais depois do envio. | [Link](https://finderlaunch.com/) |
 | Httpster | Httpster é um recurso de inspiração que apresenta sites totalmente incríveis feitos por pessoas de todo o mundo. | [Link](https://httpster.net/2021/jun/) |
 | Land Book | Coletamos sites incríveis para ajudar os criativos a encontrar inspiração e motivação para fazer coisas radicais. | [Link](https://land-book.com/) |
 | Lapa | Os melhores exemplos de página de destino. Aprenda design, baixe livros gratuitos e kits de interface do usuário. | [Link](https://www.lapa.ninja/) |
@@ -823,6 +830,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | One Page Love | Sites, modelos e recursos de uma página. | [Link](https://onepagelove.com/) |
 | Pinterest | Veja, faça, experimente, crie. A melhor parte do Pinterest é descobrir coisas e ideias novas de pessoas do mundo todo. | [Link](https://br.pinterest.com/) |
 | Product Hunt | É um lugar para os entusiastas de produtos compartilharem e conhecerem os mais recentes aplicativos móveis, sites, projetos de hardware e criações de tecnologia. | [Link](https://www.producthunt.com/) |
+| Refto Explore | Galeria com curadoria de sites, para navegar por páginas reais em busca de referências de layout, cores e tipografia. Em inglês. | [Link](https://refto.one/explore) |
 | Sitesee | Uma galeria com curadoria de sites bonitos e modernos. | [Link](https://sitesee.co/) |
 
 ## 📮 Banco de imagens gratuitas.
