@@ -238,6 +238,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "9RouterX",
+    "descricao": "Gateway auto-hospedável para modelos de linguagem, com painel local, compatibilidade com APIs da OpenAI, Anthropic e Gemini, failover e compactação de contexto.",
+    "url": "https://9routerx.yanstd.dev/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md"
+  },
+  {
     "nome": "AITrustList",
     "descricao": "Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro.",
     "url": "https://aitrustlist.com/",
@@ -977,6 +984,13 @@
     "nome": "❤️ Uiverse",
     "descricao": "Rede social de elementos de interfaces.",
     "url": "https://uiverse.io/",
+    "categoria": "Sites para desenvolvedor front-end",
+    "origem": "README.md"
+  },
+  {
+    "nome": "Z-AX Seletor de cores",
+    "descricao": "Seletor de cores no navegador: código HEX, RGB e HSL em tempo real, cores que combinam, tons e contraste. Sem cadastro.",
+    "url": "https://z-ax.com/pt/hexcolor/",
     "categoria": "Sites para desenvolvedor front-end",
     "origem": "README.md"
   },
@@ -1856,6 +1870,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "MaxGrowth AI Crawler Checker",
+    "descricao": "Verifica gratuitamente e sem cadastro como 22 bots de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot e outros) interpretam o `robots.txt` e o `/llms.txt` do seu site.",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "Memcached",
     "descricao": "Melhore o desempenho de seu website com cache.",
     "url": "https://memcached.org/",
@@ -2062,6 +2083,13 @@
     "nome": "XML Sitemaps",
     "descricao": "Criador de sitemaps.xml.",
     "url": "https://www.xml-sitemaps.com/",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
+    "nome": "ZeroLog Pipeline Converter",
+    "descricao": "Converte pipelines de CI/CD entre GitHub Actions, GitLab CI, Jenkins e outras plataformas direto no navegador, sem cadastro.",
+    "url": "https://pipeline-converter.zerolog.ch/",
     "categoria": "Ferramentas de desenvolvimento",
     "origem": "README.md"
   },
@@ -3851,6 +3879,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "BrewPage",
+    "descricao": "Hospedagem gratuita e temporária de páginas HTML, Markdown e sites estáticos: publica pelo site, pela API ou por agentes de IA e devolve um link HTTPS, sem cadastro",
+    "url": "https://brewpage.app/",
+    "categoria": "Ferramentas para hospedar seu site",
+    "origem": "README.md"
+  },
+  {
     "nome": "Buddy",
     "descricao": "Hospedagem de aplicações e sites com pipelines de CI/CD, repositórios Git e domínios",
     "url": "https://buddy.works",
@@ -3991,6 +4026,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "PepeHost",
+    "descricao": "Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias.",
+    "url": "https://pepehost.eu/en/",
+    "categoria": "Ferramentas para hospedar seu site",
+    "origem": "README.md"
+  },
+  {
     "nome": "Surge",
     "descricao": "Hospedagem gratuita para páginas estáticas",
     "url": "https://surge.sh/",
@@ -4078,6 +4120,13 @@
     "nome": "DebutPin",
     "descricao": "Plataforma gratuita de lançamento para makers indie: publique seu produto, receba votos e colecione pins permanentes.",
     "url": "https://debutpin.com/",
+    "categoria": "Sites para inspirar o seu desenvolvimento",
+    "origem": "README.md"
+  },
+  {
+    "nome": "FinderLaunch",
+    "descricao": "Plataforma de lançamento e diretório de novos produtos, com votos, comentários e ranking semanal. O lançamento gratuito vai ao ar 65 dias ou mais depois do envio.",
+    "url": "https://finderlaunch.com/",
     "categoria": "Sites para inspirar o seu desenvolvimento",
     "origem": "README.md"
   },
