@@ -981,6 +981,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Z-AX Seletor de cores",
+    "descricao": "Seletor de cores no navegador: código HEX, RGB e HSL em tempo real, cores que combinam, tons e contraste. Sem cadastro.",
+    "url": "https://z-ax.com/pt/hexcolor/",
+    "categoria": "Sites para desenvolvedor front-end",
+    "origem": "README.md"
+  },
+  {
     "nome": "❤️ CheckiO",
     "descricao": "Jogos de programação para iniciantes e avançados, onde você pode melhorar suas habilidades como dev, resolvendo desafios envolventes e tarefas divertidas usando Python e TypeScript.",
     "url": "https://checkio.org",
@@ -1852,6 +1859,13 @@
     "nome": "Mapbox",
     "descricao": "Mapas e localização para desenvolvedores.",
     "url": "https://www.mapbox.com/",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
+    "nome": "MaxGrowth AI Crawler Checker",
+    "descricao": "Verifica gratuitamente e sem cadastro como 22 bots de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot e outros) interpretam o `robots.txt` e o `/llms.txt` do seu site.",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
     "categoria": "Ferramentas de desenvolvimento",
     "origem": "README.md"
   },
@@ -3991,6 +4005,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "PepeHost",
+    "descricao": "Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias.",
+    "url": "https://pepehost.eu/en/",
+    "categoria": "Ferramentas para hospedar seu site",
+    "origem": "README.md"
+  },
+  {
     "nome": "Surge",
     "descricao": "Hospedagem gratuita para páginas estáticas",
     "url": "https://surge.sh/",
@@ -4078,6 +4099,13 @@
     "nome": "DebutPin",
     "descricao": "Plataforma gratuita de lançamento para makers indie: publique seu produto, receba votos e colecione pins permanentes.",
     "url": "https://debutpin.com/",
+    "categoria": "Sites para inspirar o seu desenvolvimento",
+    "origem": "README.md"
+  },
+  {
+    "nome": "FinderLaunch",
+    "descricao": "Plataforma de lançamento e diretório de novos produtos, com votos, comentários e ranking semanal. O lançamento gratuito vai ao ar 65 dias ou mais depois do envio.",
+    "url": "https://finderlaunch.com/",
     "categoria": "Sites para inspirar o seu desenvolvimento",
     "origem": "README.md"
   },

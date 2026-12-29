@@ -423,6 +423,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Liveweave | Codifique projetos HTML, CSS e JS. | [Link](https://liveweave.com/) |
 | Lorem Ipsum | Gerador de texto fictício. | [Link](https://br.lipsum.com/) |
 | Mapbox | Mapas e localização para desenvolvedores. | [Link](https://www.mapbox.com/) |
+| MaxGrowth AI Crawler Checker | Verifica gratuitamente e sem cadastro como 22 bots de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot e outros) interpretam o `robots.txt` e o `/llms.txt` do seu site. | [Link](https://maxgrowth.ai/en/research/ai-crawler-checker.html) |
 | Memcached | Melhore o desempenho de seu website com cache. | [Link](https://memcached.org/) |
 | Mockaroo | Gerador de dados para testes. | [Link](https://www.mockaroo.com/) |
 | Mockium | Gerador de dados para testes. | [Link](https://softwium.com/mockium/) |
@@ -798,6 +799,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Netlify | Hospedagem para sites estáticos que combina implantação global, integração contínua e HTTPS automático | [Link](https://www.netlify.com/) |
 | One.com | Serviços gerais digitais (incluindo hospedagem de sites) | [Link](https://www.one.com/pt-BR/) |
 | Oracle Cloud | Serviço de aluguel de servidores da Oracle | [Link](https://www.oracle.com/br/cloud/) |
+| PepeHost | Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias. | [Link](https://pepehost.eu/en/) |
 | Surge | Hospedagem gratuita para páginas estáticas | [Link](https://surge.sh/) |
 | Umbler | Hospedagem compartilhada, cloud computing sob taxação de uso | [Link](https://www.umbler.com/br) |
 | ❤️ Vercel | Hospedagem grátis de sites estáticos e serveless | [Link](https://vercel.com/) |
@@ -816,6 +818,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Deviant Art | DeviantArt é onde a arte e a comunidade prosperam. Explore mais de 350 milhões de peças de arte enquanto se conecta a outros artistas e entusiastas da arte. | [Link](https://www.deviantart.com/) |
 | Dribbble | Explore os principais portfólios de design do mundo. | [Link](https://dribbble.com/) |
 | DebutPin | Plataforma gratuita de lançamento para makers indie: publique seu produto, receba votos e colecione pins permanentes. | [Link](https://debutpin.com/) |
+| FinderLaunch | Plataforma de lançamento e diretório de novos produtos, com votos, comentários e ranking semanal. O lançamento gratuito vai ao ar 65 dias ou mais depois do envio. | [Link](https://finderlaunch.com/) |
 | Httpster | Httpster é um recurso de inspiração que apresenta sites totalmente incríveis feitos por pessoas de todo o mundo. | [Link](https://httpster.net/2021/jun/) |
 | Land Book | Coletamos sites incríveis para ajudar os criativos a encontrar inspiração e motivação para fazer coisas radicais. | [Link](https://land-book.com/) |
 | Lapa | Os melhores exemplos de página de destino. Aprenda design, baixe livros gratuitos e kits de interface do usuário. | [Link](https://www.lapa.ninja/) |
