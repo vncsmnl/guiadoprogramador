@@ -1856,6 +1856,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "MaxGrowth AI Crawler Checker",
+    "descricao": "Verifica gratuitamente e sem cadastro como 22 bots de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot e outros) interpretam o `robots.txt` e o `/llms.txt` do seu site.",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "Memcached",
     "descricao": "Melhore o desempenho de seu website com cache.",
     "url": "https://memcached.org/",

@@ -422,6 +422,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Liveweave | Codifique projetos HTML, CSS e JS. | [Link](https://liveweave.com/) |
 | Lorem Ipsum | Gerador de texto fictício. | [Link](https://br.lipsum.com/) |
 | Mapbox | Mapas e localização para desenvolvedores. | [Link](https://www.mapbox.com/) |
+| MaxGrowth AI Crawler Checker | Verifica gratuitamente e sem cadastro como 22 bots de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot e outros) interpretam o `robots.txt` e o `/llms.txt` do seu site. | [Link](https://maxgrowth.ai/en/research/ai-crawler-checker.html) |
 | Memcached | Melhore o desempenho de seu website com cache. | [Link](https://memcached.org/) |
 | Mockaroo | Gerador de dados para testes. | [Link](https://www.mockaroo.com/) |
 | Mockium | Gerador de dados para testes. | [Link](https://softwium.com/mockium/) |
