@@ -981,6 +981,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Z-AX Seletor de cores",
+    "descricao": "Seletor de cores no navegador: código HEX, RGB e HSL em tempo real, cores que combinam, tons e contraste. Sem cadastro.",
+    "url": "https://z-ax.com/pt/hexcolor/",
+    "categoria": "Sites para desenvolvedor front-end",
+    "origem": "README.md"
+  },
+  {
     "nome": "❤️ CheckiO",
     "descricao": "Jogos de programação para iniciantes e avançados, onde você pode melhorar suas habilidades como dev, resolvendo desafios envolventes e tarefas divertidas usando Python e TypeScript.",
     "url": "https://checkio.org",

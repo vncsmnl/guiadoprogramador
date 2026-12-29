@@ -267,6 +267,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Text Pop 3D | Cria efeitos de texto 3D. | [Link](https://textpop3d.web.app/) |
 | UI Deck | Modelo de página de destino HTML gratuitos e premium, temas de bootstrap, modelos de React, modelos de Tailwind, modelos de site HTML, e kits de interface de usuário. | [Link](https://uideck.com) |
 | ❤️ Uiverse | Rede social de elementos de interfaces. | [Link](https://uiverse.io/) |
+| Z-AX Seletor de cores | Seletor de cores no navegador: código HEX, RGB e HSL em tempo real, cores que combinam, tons e contraste. Sem cadastro. | [Link](https://z-ax.com/pt/hexcolor/) |
 
 ## 🎮 Sites para aprender a programar jogando.
 
