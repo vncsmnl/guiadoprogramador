@@ -1,0 +1,22 @@
+name: "Melhorar documentação ou trilhas"
+description: "Proponha uma correção editorial, uma trilha de estudo ou a atualização de um passo a passo."
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: "Página ou seção"
+      description: "Informe onde a alteração deve entrar. Para uma trilha nova, indique o tema."
+    validations:
+      required: true
+  - type: textarea
+    id: mudanca
+    attributes:
+      label: "O que deve mudar"
+      description: "Descreva a melhoria. Para uma trilha, inclua o público e o que a pessoa deverá conseguir fazer ao concluir."
+    validations:
+      required: true
+  - type: textarea
+    id: referencias
+    attributes:
+      label: "Referências"
+      description: "Inclua fontes ou materiais de apoio, se houver."

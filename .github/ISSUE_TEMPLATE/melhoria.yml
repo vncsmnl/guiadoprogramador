@@ -1,0 +1,22 @@
+name: "Propor uma melhoria"
+description: "Sugira uma mudança no site, no catálogo ou na automação do repositório."
+body:
+  - type: textarea
+    id: necessidade
+    attributes:
+      label: "Necessidade"
+      description: "Qual tarefa você quer facilitar e quem se beneficia?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: "Mudança proposta"
+      description: "Descreva o resultado que espera e onde a melhoria se encaixa."
+    validations:
+      required: true
+  - type: textarea
+    id: exemplos
+    attributes:
+      label: "Exemplos ou alternativas"
+      description: "Inclua referências, esboços ou outras opções, se tiver."

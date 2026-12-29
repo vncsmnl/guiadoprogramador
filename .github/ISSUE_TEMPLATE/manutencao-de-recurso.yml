@@ -1,0 +1,22 @@
+name: "Corrigir ou remover um recurso"
+description: "Aponte um link quebrado, recurso desatualizado, informação incorreta ou duplicata."
+body:
+  - type: input
+    id: entrada
+    attributes:
+      label: "Entrada atual"
+      description: "Informe o nome, o link atual e a seção onde encontrou a entrada."
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: "O que precisa mudar"
+      description: "Descreva o problema e indique se recomenda corrigir, substituir ou remover."
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: "Referência ou novo endereço"
+      description: "Inclua o endereço oficial, uma referência ou a mensagem de erro, se houver."

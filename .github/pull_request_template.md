@@ -1,14 +1,15 @@
-## Recurso
+<!-- Se houver um modelo mais específico para este PR, consulte a seção
+"Escolher um modelo" em CONTRIBUTING.md. -->
 
-- Nome e URL:
-- Categoria:
-- O que o recurso faz e em que situação ajuda:
-- Idioma e nível, se aplicável:
-- Acesso (gratuito, freemium ou pago) e necessidade de cadastro:
-- Vínculo com o projeto indicado, se houver:
+## Mudança
 
-## Antes de enviar
+- O que mudou e por quê:
+- Categoria, página ou parte do projeto afetada:
+- Issue relacionada, se houver:
 
-- [ ] Conferi o link e procurei entradas duplicadas.
-- [ ] Escrevi uma descrição factual e removi parâmetros de rastreamento.
-- [ ] Coloquei o recurso na categoria adequada e atualizei os arquivos gerados com `python scripts/catalogo.py`.
+## Verificação
+
+- Como conferi a alteração:
+
+<!-- Se o PR mexer no catálogo, execute python scripts/catalogo.py e inclua
+os arquivos gerados que mudaram. -->

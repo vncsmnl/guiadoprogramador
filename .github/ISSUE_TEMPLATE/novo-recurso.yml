@@ -1,0 +1,34 @@
+name: "Sugerir um recurso"
+description: "Indique um site, curso, ferramenta, modelo ou outro material para o catálogo."
+body:
+  - type: input
+    id: recurso
+    attributes:
+      label: "Nome e URL"
+      description: "Informe o nome e o endereço oficial do recurso."
+    validations:
+      required: true
+  - type: input
+    id: categoria
+    attributes:
+      label: "Categoria sugerida"
+      description: "Indique a seção do guia ou da lista de cursos."
+    validations:
+      required: true
+  - type: textarea
+    id: utilidade
+    attributes:
+      label: "Como o recurso ajuda"
+      description: "Descreva o que ele faz e em que situação é útil para quem programa."
+    validations:
+      required: true
+  - type: textarea
+    id: acesso
+    attributes:
+      label: "Acesso, idioma e nível"
+      description: "Informe se é gratuito, freemium ou pago, se exige cadastro, o idioma e o nível quando souber."
+  - type: textarea
+    id: vinculo
+    attributes:
+      label: "Vínculo com o projeto"
+      description: "Informe se você mantém, divulga ou trabalha no projeto indicado."

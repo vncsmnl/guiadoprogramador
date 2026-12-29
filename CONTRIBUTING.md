@@ -4,6 +4,18 @@ Adicione recursos que ajudem a estudar, desenvolver ou praticar programação. P
 
 Edite `README.md` ou `CURSOS.md` para as tabelas manuais. Siga as colunas `Nome | Descrição | Site` e a ordem da seção.
 
+## Escolher um modelo
+
+Ao abrir uma issue no GitHub, selecione o formulário na lista. Para um PR, copie o modelo correspondente para a descrição ou acrescente `template=nome-do-arquivo.md` à URL de comparação do seu branch. Se a URL já tiver parâmetros, use `&template=`. O PR aberto sem um parâmetro usa o modelo geral.
+
+| Caso | Formulário de issue | Modelo de PR |
+| --- | --- | --- |
+| Sugerir um site, curso, ferramenta ou modelo de IA | [Novo recurso](.github/ISSUE_TEMPLATE/novo-recurso.yml) | [novo-recurso.md](.github/PULL_REQUEST_TEMPLATE/novo-recurso.md) |
+| Corrigir ou remover um link ou recurso | [Manutenção de recurso](.github/ISSUE_TEMPLATE/manutencao-de-recurso.yml) | [manutencao-de-recurso.md](.github/PULL_REQUEST_TEMPLATE/manutencao-de-recurso.md) |
+| Relatar ou corrigir um erro no site, na busca ou na automação | [Bug](.github/ISSUE_TEMPLATE/bug.yml) | [bug.md](.github/PULL_REQUEST_TEMPLATE/bug.md) |
+| Propor ou entregar uma melhoria de funcionalidade | [Melhoria](.github/ISSUE_TEMPLATE/melhoria.yml) | [melhoria.md](.github/PULL_REQUEST_TEMPLATE/melhoria.md) |
+| Atualizar documentação, textos ou trilhas de estudo | [Documentação e trilhas](.github/ISSUE_TEMPLATE/documentacao.yml) | [documentacao.md](.github/PULL_REQUEST_TEMPLATE/documentacao.md) |
+
 ## Recursos de IA
 
 A tabela de Inteligência Artificial vem dos arquivos em [catalogo/ia](catalogo/ia). Para incluir um recurso, crie um JSON com nome de arquivo em minúsculas e palavras separadas por hífen.

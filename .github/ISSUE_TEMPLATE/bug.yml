@@ -1,0 +1,29 @@
+name: "Relatar um bug"
+description: "Reporte um problema no site, na busca ou nas verificações do repositório."
+body:
+  - type: input
+    id: local
+    attributes:
+      label: "Onde ocorreu"
+      description: "Informe a URL, o arquivo ou a execução do GitHub Actions."
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: "Passos para reproduzir"
+      description: "Descreva o caminho até o problema. Para a busca, inclua o termo e os filtros usados."
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: "Resultado esperado e observado"
+      description: "Explique o que deveria acontecer e o que aconteceu de fato."
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: "Ambiente e evidências"
+      description: "Inclua navegador, dispositivo, captura de tela ou trecho de log, se ajudar. Remova credenciais e dados pessoais."
