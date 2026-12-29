@@ -1,0 +1,10 @@
+{
+  "nome": "itwalks",
+  "descricao": "Skill para agentes de código que adapta um cão-robô para impressão 3D (pernas, servos, bateria), procura em simulação o jeito de ele andar e gera peças, lista de compras e programa para ESP32.",
+  "url": "https://github.com/abdumutalipabay0/itwalks",
+  "idiomas": [
+    "en"
+  ],
+  "nivel": "intermediário",
+  "acesso": "gratuito"
+}
