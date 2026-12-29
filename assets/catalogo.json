@@ -2105,6 +2105,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Zipline",
+    "descricao": "Executa jobs do GitHub Actions em máquinas Linux de 2 a 64 vCPUs, com 12.000 minutos de vCPU gratuitos por mês e cobrança por uso depois disso.",
+    "url": "https://zipline.fast/",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "zoxide",
     "descricao": "Navega para diretórios frequentes com um comando que aprende com o histórico de uso.",
     "url": "https://github.com/ajeetdsouza/zoxide",
