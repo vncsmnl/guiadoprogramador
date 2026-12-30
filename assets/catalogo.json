@@ -4077,6 +4077,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "Simafri VPS for Students",
+    "descricao": "VPS gratuito por 10 meses (1 vCPU, 2 GB de RAM, 20 GB NVMe, acesso root por SSH) para estudantes de escolas parceiras da Fondation Simafri; a escola confirma a matrícula.",
+    "url": "https://www.simafri.com/br/vps-gratis-para-estudantes/",
+    "categoria": "Ferramentas para hospedar seu site",
+    "origem": "README.md"
+  },
+  {
     "nome": "Surge",
     "descricao": "Hospedagem gratuita para páginas estáticas",
     "url": "https://surge.sh/",
