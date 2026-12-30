@@ -808,6 +808,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | One.com | Serviços gerais digitais (incluindo hospedagem de sites) | [Link](https://www.one.com/pt-BR/) |
 | Oracle Cloud | Serviço de aluguel de servidores da Oracle | [Link](https://www.oracle.com/br/cloud/) |
 | PepeHost | Hospedagem paga de servidores Minecraft (Java e Bedrock) na Alemanha e na Polônia, com painel Pterodactyl e servidor de teste grátis por 7 dias. | [Link](https://pepehost.eu/en/) |
+| Simafri VPS for Students | VPS gratuito por 10 meses (1 vCPU, 2 GB de RAM, 20 GB NVMe, acesso root por SSH) para estudantes de escolas parceiras da Fondation Simafri; a escola confirma a matrícula. | [Link](https://www.simafri.com/br/vps-gratis-para-estudantes/) |
 | Surge | Hospedagem gratuita para páginas estáticas | [Link](https://surge.sh/) |
 | Umbler | Hospedagem compartilhada, cloud computing sob taxação de uso | [Link](https://www.umbler.com/br) |
 | ❤️ Vercel | Hospedagem grátis de sites estáticos e serveless | [Link](https://vercel.com/) |
