@@ -365,6 +365,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 |--------------|-----------|------------|
 | Atuin | Histórico de comandos pesquisável entre sessões de terminal, com sincronização opcional. | [Link](https://github.com/atuinsh/atuin) |
 | .NET Fiddle | Codifique e compartilhe projetos C# online. | [Link](https://dotnetfiddle.net/) |
+| 12happy | Monitora sites, APIs e servidores e avisa quando algum sai do ar. O plano gratuito tem 50 monitores, verificados a cada 5 minutos, e exige cadastro. | [Link](https://www.12hpy.com/pt/free-uptime-monitoring) |
 | 1PageRank | Ranqueie seu site nos mecanismos de buscas e aprenda com a concorrência. | [Link](http://www.1pagerank.com/) |
 | 4Devs | Ferramentas online gratuitas, geradores de cpf, conta bancária, pessoas, CNPJ, CEP, RG, validadores, encoders e muitas outras. | [Link](https://www.4devs.com.br/) |
 | Agent Parts | Gera exemplos de requisições para as APIs de busca da Exa, Tavily e Brave em cURL, Python e Node.js, sem enviar a consulta. | [Link](https://agentparts.dev/data/web-search-requests/) |
