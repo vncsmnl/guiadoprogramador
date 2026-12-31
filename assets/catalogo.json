@@ -1466,6 +1466,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "12happy",
+    "descricao": "Monitora sites, APIs e servidores e avisa quando algum sai do ar. O plano gratuito tem 50 monitores, verificados a cada 5 minutos, e exige cadastro.",
+    "url": "https://www.12hpy.com/pt/free-uptime-monitoring",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "1PageRank",
     "descricao": "Ranqueie seu site nos mecanismos de buscas e aprenda com a concorrência.",
     "url": "http://www.1pagerank.com/",
