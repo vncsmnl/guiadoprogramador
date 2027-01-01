@@ -932,6 +932,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | Gradient Hunt | Uma plataforma gratuita e aberta para inspiração de cores com milhares de gradientes de cores modernos feitos à mão | [Link](https://gradienthunt.com/) |
 | Happy Hues | Site de inspiração de paleta de cores que funciona como um exemplo do mundo real de como as cores podem ser usadas em seus projetos de design. | [Link](https://www.happyhues.co/) |
 | Paletton | Seja você um designer profissional, um artista iniciante ou apenas um iniciante curioso no mundo da arte e do design, a Paletton está aqui para ajudá-lo com todas as suas necessidades de paleta de cores. | [Link](https://paletton.com/) |
+| Pik | Aplicativo para Mac e Windows que captura a cor de qualquer pixel da tela, organiza paletas e copia em 28 formatos de código. Pago, com teste de 15 dias; versão beta em inglês. | [Link](https://actnow.dev/pik) |
 | ❤️ Pigment | Uma maneira única de gerar cores frescas e vibrantes com base em iluminação e pigmento, em vez de matemática. Encontre uma paleta de cores bonita e gratuita em segundos para iniciar seu próximo projeto. | [Link](https://pigment.shapefactory.co/) |
 | WebGradient | WebGradients é uma coleção gratuita de 180 gradientes lineares que você pode usar como pano de fundo de conteúdo em qualquer parte do seu site. | [Link](https://webgradients.com/) |
 
