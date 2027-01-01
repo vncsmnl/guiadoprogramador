@@ -245,6 +245,17 @@
     "origem": "README.md"
   },
   {
+    "nome": "Agent Duel",
+    "descricao": "Aplicativo desktop que passa a mesma tarefa de programação a dois modelos de IA sem mostrar os nomes, cada um em uma cópia do seu repositório. Você escolhe o melhor resultado e só depois vê quais eram.",
+    "url": "https://agentduel.com/",
+    "categoria": "Inteligência Artificial",
+    "origem": "README.md",
+    "idiomas": [
+      "en"
+    ],
+    "acesso": "gratuito"
+  },
+  {
     "nome": "AITrustList",
     "descricao": "Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro.",
     "url": "https://aitrustlist.com/",
