@@ -148,6 +148,7 @@ Abaixo você encontra materiais para te ajudar a se tornar um desenvolvedor ou s
 | Nome | Descrição | Site |
 | --- | --- | --- |
 | 9RouterX | Gateway auto-hospedável para modelos de linguagem, com painel local, compatibilidade com APIs da OpenAI, Anthropic e Gemini, failover e compactação de contexto. | [Link](https://9routerx.yanstd.dev/) |
+| Agent Duel | Aplicativo desktop que passa a mesma tarefa de programação a dois modelos de IA sem mostrar os nomes, cada um em uma cópia do seu repositório. Você escolhe o melhor resultado e só depois vê quais eram. | [Link](https://agentduel.com/) |
 | AITrustList | Diretório de software de IA classificado por tráfego estimado e sinais de crescimento, com rastreamento de ofertas vitalícias e leitura gratuita sem cadastro. | [Link](https://aitrustlist.com/) |
 | Arena AI | Compara respostas de modelos em duelos e publica classificações por tipo de tarefa. | [Link](https://arena.ai/) |
 | Awesome Embodied AI | Índice em inglês e chinês de simuladores, conjuntos de dados e ferramentas de aprendizado para robótica. | [Link](https://github.com/fendouai/awesome-embodied-ai) |

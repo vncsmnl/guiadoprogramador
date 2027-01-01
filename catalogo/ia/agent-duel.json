@@ -1,0 +1,9 @@
+{
+  "nome": "Agent Duel",
+  "descricao": "Aplicativo desktop que passa a mesma tarefa de programação a dois modelos de IA sem mostrar os nomes, cada um em uma cópia do seu repositório. Você escolhe o melhor resultado e só depois vê quais eram.",
+  "url": "https://agentduel.com/",
+  "idiomas": [
+    "en"
+  ],
+  "acesso": "gratuito"
+}
