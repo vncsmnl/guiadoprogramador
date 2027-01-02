@@ -1697,6 +1697,13 @@
     "origem": "README.md"
   },
   {
+    "nome": "FineDot",
+    "descricao": "Área de trabalho remota nativa Mac-para-Mac (Apple Silicon, macOS 15+) com texto nítido 4:2:2 10-bit, rolagem fluida de até 120 Hz e conexão direta criptografada via LAN ou Tailscale sem conta ou nuvem.",
+    "url": "https://finedot.app/pt/",
+    "categoria": "Ferramentas de desenvolvimento",
+    "origem": "README.md"
+  },
+  {
     "nome": "❤️ Firebase",
     "descricao": "Desenvolva aplicativos mobile e web incríveis este serviço da Google.",
     "url": "https://firebase.google.com/?hl=pt-BR",
