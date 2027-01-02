@@ -398,6 +398,7 @@ Ferramentas que conectam modelos ao repositório, ao editor ou ao terminal. Um h
 | EasyForms | API open source que permite criação formulários de contato com HTML puro. | [Link](https://easyforms.vercel.app/) |
 | Editor.md | Editor Markdown online e open source. | [Link](https://pandao.github.io/editor.md/en.html) |
 | Explain Shell | Escreva uma linha de comando para ver o texto de ajuda que corresponde a cada argumento. | [Link](https://explainshell.com/) |
+| FineDot | Área de trabalho remota nativa Mac-para-Mac (Apple Silicon, macOS 15+) com texto nítido 4:2:2 10-bit, rolagem fluida de até 120 Hz e conexão direta criptografada via LAN ou Tailscale sem conta ou nuvem. | [Link](https://finedot.app/pt/) |
 | ❤️ Firebase | Desenvolva aplicativos mobile e web incríveis este serviço da Google. | [Link](https://firebase.google.com/?hl=pt-BR) |
 | Firefox Developer Edition | Navegador web para desenvolvedores web. | [Link](https://www.mozilla.org/pt-BR/firefox/developer/) |
 | Generate Data | Gerador de dados para testes. | [Link](http://www.generatedata.com/) |
